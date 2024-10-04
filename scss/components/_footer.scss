@@ -1,0 +1,7 @@
+@use "./abstracts" as *;
+
+.site-footer {
+    padding: $spacing-600 0;
+    background: $green-700;
+    color: $gray-0;
+}

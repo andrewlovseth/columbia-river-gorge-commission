@@ -1,0 +1,73 @@
+@use "./abstracts" as *;
+
+.header-nav {
+    &__list-item {
+        position: relative;
+
+        &:hover > .header-nav__dropdown-menu,
+        &:focus-within > .header-nav__dropdown-menu {
+            display: grid;
+        }
+    }
+
+    &__dropdown-menu {
+        list-style: none;
+        position: absolute;
+        top: calc(80%);
+        right: 0;
+        display: none;
+        z-index: 1000;
+
+        width: 17.5rem;
+        padding: $spacing-500;
+        background: $orange-50;
+        border: 1px solid $green-300;
+        border-radius: $spacing-100;
+        box-shadow: -17px 221px 62px 0px rgba(0, 0, 0, 0), -11px 141px 57px 0px rgba(0, 0, 0, 0.01),
+            -6px 80px 48px 0px rgba(0, 0, 0, 0.05), -3px 35px 35px 0px rgba(0, 0, 0, 0.09),
+            -1px 9px 19px 0px rgba(0, 0, 0, 0.1);
+
+        gap: $spacing-300;
+    }
+
+    &__menu-item {
+        padding: 0;
+        margin: 0;
+        line-height: 1em;
+    }
+
+    &__menu-header {
+        font-size: 0.675rem;
+        text-transform: uppercase;
+        color: rgba($orange-950, 0.5);
+        letter-spacing: 0.05em;
+        font-weight: 600;
+    }
+
+    &__menu-divider {
+        padding: $spacing-200 0;
+        &::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: $green-100;
+        }
+    }
+
+    &__menu-link {
+        a {
+            display: block;
+            font-size: 1rem;
+            color: $orange-950;
+            font-weight: 550;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+.admin-nav {
+}

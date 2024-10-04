@@ -1,0 +1,12 @@
+@use "./abstracts" as *;
+
+body {
+    background: #f5f5f5;
+}
+
+.site {
+    display: grid;
+    gap: 0;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
