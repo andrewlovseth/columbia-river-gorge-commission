@@ -1,7 +1,125 @@
 @use "./abstracts" as *;
 
 .site-footer {
-    padding: $spacing-600 0;
+    padding: $spacing-600;
     background: $green-700;
-    color: $gray-0;
+    color: $orange-50;
+
+    @include mq(desktop-small) {
+        padding: $spacing-800 $spacing-600;
+    }
+
+    &__wrapper {
+        display: grid;
+        gap: $spacing-600;
+        max-width: 1200px;
+        margin: 0 auto;
+
+        @include mq(tablet) {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        @include mq(desktop-small) {
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+    }
+
+    &__contact {
+        p {
+            font-size: 0.875rem;
+
+            & + p {
+                margin-top: 1.5rem;
+            }
+        }
+
+        a {
+            color: $orange-50;
+
+            &.email,
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .copyright {
+        border-top: 1px solid rgba($orange-50, 0.5);
+        margin-top: $spacing-600;
+        padding-top: $spacing-300;
+        grid-column: 1 / -1;
+
+        @include mq(tablet) {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        p {
+            font-size: 0.875rem;
+
+            span {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+        }
+
+        .links {
+            display: flex;
+            gap: $spacing-400;
+
+            @include mq(tablet) {
+                justify-content: flex-end;
+            }
+
+            a {
+                color: $orange-50;
+                font-size: 0.875rem;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+
+.footer-nav {
+    @include mq(tablet-small) {
+        columns: 2;
+        column-gap: $spacing-600;
+    }
+
+    @include mq(tablet) {
+        grid-column: span 3;
+        columns: 3;
+    }
+
+    &__group {
+        margin-bottom: $spacing-600;
+        break-inside: avoid-column;
+    }
+    &__header {
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: $orange-50;
+        font-weight: 550;
+        display: inline-block;
+        border-bottom: 1px solid;
+        margin-bottom: $spacing-200;
+    }
+
+    &__list {
+        padding: 0;
+        display: grid;
+        gap: $spacing-200;
+    }
+
+    &__link {
+        color: $orange-50;
+        font-size: 0.875rem;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
 }

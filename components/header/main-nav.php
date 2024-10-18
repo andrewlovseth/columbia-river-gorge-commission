@@ -1,7 +1,7 @@
 
 <?php if(have_rows('header_main_nav', 'options')): ?>
 
-    <nav class="main-nav">
+    <nav class="main-nav desktop-nav">
         <ul class="main-nav__list | header-nav" role="nav">
             <?php while(have_rows('header_main_nav', 'options')): the_row(); ?>
 
@@ -67,5 +67,13 @@
             <?php endwhile; ?>
         </ul>
     </nav>
+
+    <div class="site-header__hamburger hamburger">
+        <a href="#" class="hamburger__link js-nav-trigger">
+            <div class="hamburger__buns">
+                <div class="hamburger__patty"></div>
+            </div>
+        </a>
+    </div>
 
 <?php endif; ?>

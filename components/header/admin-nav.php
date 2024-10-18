@@ -20,7 +20,7 @@
                     </a>
 
                     <?php if(have_rows('menu')): ?>
-                        <ul class="admin-nav__dropdown-menu | header-nav__dropdown-menu" role="nav">
+                        <ul class="admin-nav__dropdown-menu | header-nav__dropdown-menu" id="<?php echo sanitize_title_with_dashes($label); ?>-dropdown-menu" role="nav">
                             <?php while(have_rows('menu')) : the_row(); ?>
 
                                 <?php if( get_row_layout() == 'menu_header' ): ?>

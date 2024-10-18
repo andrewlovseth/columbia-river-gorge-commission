@@ -18,6 +18,9 @@
 		<?php get_template_part('components/header/admin-nav'); ?>
 
 		<?php get_template_part('components/header/main-nav'); ?>
+
+		<?php get_template_part('components/header/mobile-nav'); ?>
+
 	</header>
     
     <main class="site-content">

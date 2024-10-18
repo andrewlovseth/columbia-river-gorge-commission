@@ -6,14 +6,18 @@
     border-bottom: 1px solid $orange-100;
 
     &__list {
-        display: flex;
         justify-content: flex-end;
         align-items: center;
-        gap: $spacing-700;
+        gap: $spacing-600;
         padding: 0;
         margin: 0;
         left: unset;
         right: 0;
+        display: flex;
+
+        @include mq(desktop-small) {
+            gap: $spacing-700;
+        }
 
         &-item {
             & > a {
@@ -22,8 +26,12 @@
                 padding: $spacing-300 0;
                 gap: 6px;
                 color: $orange-50;
-                font-size: 0.875rem;
+                font-size: 0.75rem;
                 font-weight: 500;
+
+                @include mq(desktop-small) {
+                    font-size: 0.875rem;
+                }
             }
         }
     }

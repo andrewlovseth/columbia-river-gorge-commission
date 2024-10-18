@@ -73,6 +73,7 @@ img,
 picture {
   max-width: 100%;
   display: block;
+  height: auto;
 }
 
 /* Inherit fonts for inputs and buttons */
@@ -114,6 +115,9 @@ body {
   gap: 0;
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
+}
+.site-content {
+  min-height: 50vh;
 }
 
 /*
@@ -273,14 +277,28 @@ h1 {
     Version: 1.0
 
 */
-.site-logo {
+.site-header .site-logo {
   position: relative;
 }
-.site-logo__link {
+.site-header .site-logo__link {
   display: block;
   position: absolute;
   top: 0.75rem;
-  left: 2rem;
+  left: 1rem;
+}
+@media only screen and (min-width: 62rem) {
+  .site-header .site-logo__link {
+    left: 2rem;
+  }
+}
+
+.site-logo img {
+  width: 6rem;
+}
+@media only screen and (min-width: 62rem) {
+  .site-logo img {
+    width: unset;
+  }
 }
 
 /*
@@ -373,10 +391,24 @@ h1 {
   align-items: center;
   gap: 6px;
   color: #381a10;
-  font-size: 1rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   font-weight: 500;
+  font-size: 0.875rem;
+}
+@media only screen and (min-width: 80rem) {
+  .main-nav__list-item > a {
+    font-size: 1rem;
+  }
+}
+
+.desktop-nav {
+  display: none;
+}
+@media only screen and (min-width: 62rem) {
+  .desktop-nav {
+    display: block;
+  }
 }
 
 /*
@@ -393,14 +425,19 @@ h1 {
   border-bottom: 1px solid #f7f0e0;
 }
 .admin-nav__list {
-  display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 3rem;
+  gap: 2rem;
   padding: 0;
   margin: 0;
   left: unset;
   right: 0;
+  display: flex;
+}
+@media only screen and (min-width: 62rem) {
+  .admin-nav__list {
+    gap: 3rem;
+  }
 }
 .admin-nav__list-item > a {
   display: flex;
@@ -408,8 +445,209 @@ h1 {
   padding: 0.75rem 0;
   gap: 6px;
   color: #fbf8ef;
-  font-size: 0.875rem;
+  font-size: 0.75rem;
   font-weight: 500;
+}
+@media only screen and (min-width: 62rem) {
+  .admin-nav__list-item > a {
+    font-size: 0.875rem;
+  }
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.site-header__mobile {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(14rem, 16rem) 1fr;
+  padding: 2rem;
+  align-items: center;
+  position: relative;
+  z-index: 1000;
+}
+@media only screen and (min-width: 48rem) {
+  .site-header__mobile {
+    display: none;
+  }
+}
+
+.site-logo a:hover {
+  text-decoration: none;
+}
+
+#mobile-nav {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  height: 100vh;
+  width: 75%;
+  z-index: 999;
+  overflow-y: scroll;
+  background-color: #3f4133;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+  transform: translateX(-100%);
+  transition: all 0.3s ease-in-out;
+}
+@media only screen and (min-width: 62rem) {
+  #mobile-nav {
+    display: none !important;
+  }
+}
+#mobile-nav.is-open {
+  transform: translateX(0);
+  left: 0;
+}
+
+.mobile-nav {
+  padding: 2rem;
+}
+.mobile-nav__group {
+  margin-bottom: 2rem;
+}
+.mobile-nav__header {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fbf8ef;
+  font-weight: 550;
+  display: inline-block;
+  border-bottom: 1px solid;
+  margin-bottom: 0.5rem;
+}
+.mobile-nav__list {
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.mobile-nav__link {
+  color: #fbf8ef;
+  font-size: 0.875rem;
+}
+.mobile-nav__link:hover {
+  text-decoration: underline;
+}
+
+.site-nav__mobile {
+  padding: 2rem;
+  display: grid;
+  gap: 2rem;
+  align-self: start;
+}
+.site-nav__mobile-item {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.site-nav__mobile-link {
+  display: block;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: clamp(0.64rem, 0.715rem - 0.0625vw, 0.7025rem);
+  transition: all 150ms ease;
+}
+.site-nav__mobile-link:hover {
+  color: #ffffff;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: transparent;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 998;
+}
+.overlay.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hamburger {
+  display: grid;
+  justify-content: end;
+  padding: 1rem 2rem;
+  background: #fbf8ef;
+  border-bottom: 1px solid #7e8260;
+}
+@media only screen and (min-width: 48rem) {
+  .hamburger {
+    display: flex;
+    align-items: center;
+  }
+}
+@media only screen and (min-width: 62rem) {
+  .hamburger {
+    display: none;
+  }
+}
+.hamburger__link {
+  display: flex;
+  align-items: center;
+}
+.hamburger__buns {
+  width: 2rem;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+.hamburger__patty {
+  width: 2rem;
+  height: 2px;
+  background: #565a43;
+  transition: all 0.2s;
+  position: relative;
+  border-radius: 0.125rem;
+}
+.hamburger__patty:after, .hamburger__patty:before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 2px;
+  background: #565a43;
+  position: absolute;
+  z-index: 1;
+  transition: all 0.2s;
+  border-radius: 0.125rem;
+}
+.hamburger__patty:before {
+  top: -6px;
+}
+.hamburger__patty:after {
+  top: 6px;
+}
+.hamburger.nav-open .hamburger__patty {
+  background: transparent;
+}
+.hamburger.nav-open .hamburger__patty::before {
+  rotate: 45deg;
+  top: 0;
+}
+.hamburger.nav-open .hamburger__patty::after {
+  rotate: -45deg;
+  top: 0;
+}
+
+@media (width <= 991px) {
+  .mobile-nav-open {
+    overflow: hidden;
+  }
+}
+
+@media (width <= 430px) {
+  #administration-dropdown-menu {
+    right: -62%;
+  }
 }
 
 /*
@@ -421,7 +659,117 @@ h1 {
 
 */
 .site-footer {
-  padding: 2rem 0;
+  padding: 2rem;
   background: #565a43;
-  color: #ffffff;
+  color: #fbf8ef;
+}
+@media only screen and (min-width: 62rem) {
+  .site-footer {
+    padding: 4rem 2rem;
+  }
+}
+.site-footer__wrapper {
+  display: grid;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+@media only screen and (min-width: 48rem) {
+  .site-footer__wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media only screen and (min-width: 62rem) {
+  .site-footer__wrapper {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.site-footer__contact p {
+  font-size: 0.875rem;
+}
+.site-footer__contact p + p {
+  margin-top: 1.5rem;
+}
+.site-footer__contact a {
+  color: #fbf8ef;
+}
+.site-footer__contact a.email, .site-footer__contact a:hover {
+  text-decoration: underline;
+}
+.site-footer .copyright {
+  border-top: 1px solid rgba(251, 248, 239, 0.5);
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  grid-column: 1/-1;
+}
+@media only screen and (min-width: 48rem) {
+  .site-footer .copyright {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.site-footer .copyright p {
+  font-size: 0.875rem;
+}
+.site-footer .copyright p span {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.site-footer .copyright .links {
+  display: flex;
+  gap: 1rem;
+}
+@media only screen and (min-width: 48rem) {
+  .site-footer .copyright .links {
+    justify-content: flex-end;
+  }
+}
+.site-footer .copyright .links a {
+  color: #fbf8ef;
+  font-size: 0.875rem;
+}
+.site-footer .copyright .links a:hover {
+  text-decoration: underline;
+}
+
+@media only screen and (min-width: 30rem) {
+  .footer-nav {
+    -moz-columns: 2;
+         columns: 2;
+    -moz-column-gap: 2rem;
+         column-gap: 2rem;
+  }
+}
+@media only screen and (min-width: 48rem) {
+  .footer-nav {
+    grid-column: span 3;
+    -moz-columns: 3;
+         columns: 3;
+  }
+}
+.footer-nav__group {
+  margin-bottom: 2rem;
+  -moz-column-break-inside: avoid;
+       break-inside: avoid-column;
+}
+.footer-nav__header {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fbf8ef;
+  font-weight: 550;
+  display: inline-block;
+  border-bottom: 1px solid;
+  margin-bottom: 0.5rem;
+}
+.footer-nav__list {
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.footer-nav__link {
+  color: #fbf8ef;
+  font-size: 0.875rem;
+}
+.footer-nav__link:hover {
+  text-decoration: underline;
 }
