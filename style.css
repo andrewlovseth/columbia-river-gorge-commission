@@ -6,6 +6,7 @@
     Version: 1.0
 
 */
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
 @font-face {
   font-family: "National Park";
   src: url("fonts/NationalPark-VariableVF.woff2") format("woff2");
@@ -107,7 +108,7 @@ time {
 
 */
 body {
-  background: #f5f5f5;
+  background: #fdfdf9;
 }
 
 .site {
@@ -151,11 +152,6 @@ a {
   background: blue;
   color: white;
   text-shadow: none;
-}
-
-h1 {
-  padding-top: 4rem;
-  font-size: 100px;
 }
 
 /*
@@ -267,6 +263,91 @@ h1 {
 .copy-3 {
   font-size: 17px;
   line-height: 1.5;
+}
+
+.container {
+  container-type: inline-size;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.section-header {
+  text-align: center;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
+.section-header__green {
+  background-color: #d3d4c2;
+  border: 1px solid #9a9e7d;
+}
+.section-header__blue {
+  background-color: #cadfed;
+  border: 1px solid #67a6c9;
+}
+.section-header__orange {
+  background-color: #e7d2a0;
+  border: 1px solid #d19f4e;
+}
+
+.section-title {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.notices {
+  margin-bottom: 1rem;
+}
+
+.notice {
+  width: 100%;
+}
+.notice__basic {
+  background-color: #ffdb51;
+  border: 1px solid #d1b859;
+  border-radius: 0.25rem;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+@media only screen and (min-width: 48rem) {
+  .notice__basic {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.notice__date {
+  display: inline-block;
+  background: #37392e;
+  color: #ffffff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+.notice__copy strong,
+.notice__copy b {
+  font-weight: 600;
 }
 
 /*
@@ -795,7 +876,7 @@ h1 {
 }
 .swiper-wrapper {
   max-height: 100%;
-  height: 100% t;
+  height: 100%;
   display: flex;
 }
 .swiper-slide {
@@ -834,6 +915,7 @@ h1 {
   inset: 0;
   border-radius: 0.125rem;
   border: 1px solid transparent;
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 .swiper-pagination-bullet-active .swiper-pagination-thumb__wrapper::after {
   background: unset;
@@ -878,6 +960,7 @@ h1 {
   width: calc(100% - 2rem);
   max-width: 64rem;
   margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 @media only screen and (min-width: 48rem) {
   .hero__copy-wrapper {
@@ -885,6 +968,115 @@ h1 {
   }
 }
 
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
 .land-use-applications {
-  min-height: 50vh;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+.land-use-applications__headline {
+  text-align: center;
+  font-size: clamp(1.8019rem, 1.3993rem + 2.0131vw, 3.815rem);
+  font-weight: 400;
+  font-family: "Lexend", sans-serif;
+  color: #565a43;
+  padding-bottom: 2rem;
+}
+.land-use-applications__links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+  gap: 1rem;
+  grid-auto-rows: 1fr;
+}
+.land-use-applications__link {
+  align-content: center;
+  display: grid;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: #f4f5f0;
+  border: 1px solid #d3d4c2;
+  padding: 2rem;
+  text-align: center;
+  color: #1c1d16;
+  transition: background-color 300ms ease-in-out;
+}
+@container (width <= 50rem) {
+  .land-use-applications__link {
+    padding: 0.5rem 2rem;
+  }
+}
+.land-use-applications__link:hover {
+  background-color: #e7e8df;
+}
+.land-use-applications__link.is-klickitat {
+  background-color: #61664a;
+  border-color: #7e8260;
+  color: #ffffff;
+}
+.land-use-applications__link.is-klickitat:hover {
+  background-color: #565a43;
+}
+.land-use-applications__link.is-klickitat .county {
+  color: #ffffff;
+}
+.land-use-applications__link.is-klickitat .external-link {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #565a43;
+  font-size: clamp(0.64rem, 0.715rem - 0.0625vw, 0.7025rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.125rem 0.5rem;
+  text-decoration: none;
+  border-radius: 0.125rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+}
+.land-use-applications__link .county {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  font-weight: 600;
+  color: #565a43;
+}
+.land-use-applications__link .external-link {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: underline;
+}
+.land-use-applications__map img {
+  mix-blend-mode: multiply;
+  width: 100%;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.current-work {
+  padding-bottom: 2rem;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.connect {
+  padding-bottom: 2rem;
 }

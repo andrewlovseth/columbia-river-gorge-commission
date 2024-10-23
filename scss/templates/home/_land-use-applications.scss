@@ -1,3 +1,93 @@
+@use "./abstracts" as *;
+
 .land-use-applications {
-    min-height: 50vh;
+    padding-top: $spacing-700;
+    padding-bottom: $spacing-600;
+
+    &__headline {
+        text-align: center;
+        font-size: $type-size-900;
+        font-weight: 400;
+        font-family: $lexend;
+        color: $green-700;
+        padding-bottom: 2rem;
+    }
+
+    &__links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+        gap: $spacing-400;
+        grid-auto-rows: 1fr;
+    }
+
+    &__link {
+        align-content: center;
+        display: grid;
+        justify-content: center;
+        gap: $spacing-300;
+        background-color: $green-50;
+        border: 1px solid $green-200;
+        padding: $spacing-600;
+        text-align: center;
+        color: $green-950;
+        transition: background-color 300ms ease-in-out;
+
+        @container (width <= 50rem) {
+            padding: $spacing-200 $spacing-600;
+        }
+
+        &:hover {
+            background-color: $green-100;
+        }
+
+        &.is-klickitat {
+            background-color: $green-600;
+            border-color: $green-500;
+            color: $gray-0;
+
+            &:hover {
+                background-color: $green-700;
+            }
+
+            .county {
+                color: $gray-0;
+            }
+
+            .external-link {
+                display: inline-block;
+                background-color: $gray-0;
+                color: $green-700;
+                font-size: $type-size-100;
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+                padding: $spacing-050 $spacing-200;
+                text-decoration: none;
+                border-radius: $border-radius-050;
+                width: fit-content;
+                margin: 0 auto;
+            }
+        }
+
+        .county {
+            font-size: $type-size-400;
+            font-weight: 600;
+            color: $green-700;
+        }
+
+        .external-link {
+            font-size: $type-size-300;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: $spacing-200;
+            text-decoration: underline;
+        }
+    }
+
+    &__map {
+        img {
+            mix-blend-mode: multiply;
+            width: 100%;
+        }
+    }
 }

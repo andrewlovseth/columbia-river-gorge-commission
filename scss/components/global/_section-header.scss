@@ -1,0 +1,33 @@
+@use "./abstracts" as *;
+
+.section-header {
+    text-align: center;
+    padding: $spacing-200;
+    margin-bottom: $spacing-400;
+
+    &__green {
+        background-color: $green-200;
+        border: 1px solid $green-400;
+    }
+
+    &__blue {
+        background-color: $blue-200;
+        border: 1px solid $blue-400;
+    }
+
+    &__orange {
+        background-color: $orange-200;
+        border: 1px solid $orange-400;
+    }
+}
+
+.section-title {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: $type-size-400;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-200;
+}
