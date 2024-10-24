@@ -84,6 +84,28 @@
         }
     }
 
+    &__additional-links {
+        padding-top: $spacing-400;
+
+        p {
+            display: flex;
+            gap: 0 $spacing-400;
+            flex-wrap: wrap;
+            font-size: $type-size-300;
+        }
+
+        strong {
+            font-weight: 600;
+            display: inline-block;
+            margin-right: -8px;
+        }
+
+        a {
+            text-decoration: underline;
+            color: $gray-700;
+        }
+    }
+
     &__map {
         img {
             mix-blend-mode: multiply;

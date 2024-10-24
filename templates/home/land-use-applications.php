@@ -58,6 +58,32 @@
             </div>
         <?php endif; ?>
 
+        <?php if(have_rows('additional_links')): ?>
+            <div class="land-use-applications__additional-links">
+
+                <p>
+                    <strong>Additional Links:</strong>
+
+                    <?php while(have_rows('additional_links')): the_row(); ?>
+
+                        <?php
+                            $link = get_sub_field('link');
+                                if( $link ): 
+                            $link_url = $link['url'];
+                            $link_title = $link['title'];
+                            $link_target = $link['target'] ? $link['target'] : '_self';
+                        ?>
+
+                            <a href="<?php echo esc_url($link_url); ?>" target="<?php echo esc_attr($link_target); ?>"><?php echo esc_html($link_title); ?></a>
+
+                        <?php endif; ?>
+
+                    <?php endwhile; ?>                
+                </p>
+
+            </div>
+        <?php endif; ?>
+
         <div class="land-use-applications__map">
             <a href="<?php echo $map_link; ?>">
                 <?php echo wp_get_attachment_image($map['ID'], 'full'); ?>

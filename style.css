@@ -144,12 +144,12 @@ a {
 }
 
 ::-moz-selection {
-  background: blue;
+  background: #c88338;
   text-shadow: none;
 }
 
 ::selection {
-  background: blue;
+  background: #c88338;
   color: white;
   text-shadow: none;
 }
@@ -1051,6 +1051,24 @@ a {
   justify-content: center;
   gap: 0.5rem;
   text-decoration: underline;
+}
+.land-use-applications__additional-links {
+  padding-top: 1rem;
+}
+.land-use-applications__additional-links p {
+  display: flex;
+  gap: 0 1rem;
+  flex-wrap: wrap;
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+}
+.land-use-applications__additional-links strong {
+  font-weight: 600;
+  display: inline-block;
+  margin-right: -8px;
+}
+.land-use-applications__additional-links a {
+  text-decoration: underline;
+  color: #525252;
 }
 .land-use-applications__map img {
   mix-blend-mode: multiply;
