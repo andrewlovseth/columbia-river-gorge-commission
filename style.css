@@ -269,6 +269,15 @@ a {
   container-type: inline-size;
 }
 
+.pile {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.pile > * {
+  grid-area: 1/1;
+}
+
 /*
 
     Theme Name: Columbia River Gorge Commission
@@ -978,7 +987,7 @@ a {
 */
 .land-use-applications {
   padding-top: 3rem;
-  padding-bottom: 2rem;
+  padding-bottom: 4rem;
 }
 .land-use-applications__headline {
   text-align: center;
@@ -1084,7 +1093,54 @@ a {
 
 */
 .current-work {
-  padding-bottom: 2rem;
+  padding-bottom: 4rem;
+}
+.current-work__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 1rem;
+}
+@media only screen and (min-width: 62rem) {
+  .current-work__wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.current-work__image {
+  aspect-ratio: 288/244;
+}
+@container (width <= 60rem) {
+  .current-work__image {
+    aspect-ratio: 16/9;
+  }
+}
+.current-work__image::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: rgba(67, 139, 180, 0.5);
+}
+.current-work__image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  filter: saturate(70%) grayscale(80%);
+}
+.current-work__title {
+  display: block;
+  z-index: 2;
+  font-size: clamp(1.125rem, 1.0375rem + 0.4375vw, 1.5625rem);
+  font-weight: 500;
+  color: #ffffff;
+  text-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  text-align: center;
+  text-wrap: balance;
+  line-height: 1.1;
 }
 
 /*

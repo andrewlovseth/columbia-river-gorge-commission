@@ -1,0 +1,9 @@
+.pile {
+    display: grid;
+    place-items: center;
+    position: relative;
+
+    & > * {
+        grid-area: 1/1;
+    }
+}
