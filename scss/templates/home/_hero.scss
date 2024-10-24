@@ -75,7 +75,7 @@
     &__image {
         aspect-ratio: 4 / 3;
 
-        @include mq(tablet-small) {
+        @include mq(tablet) {
             aspect-ratio: 1600 / 718;
         }
 
