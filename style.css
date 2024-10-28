@@ -382,13 +382,8 @@ a {
   display: block;
   position: absolute;
   top: 0.75rem;
-  left: 1rem;
+  left: 2rem;
   z-index: 2222;
-}
-@media only screen and (min-width: 62rem) {
-  .site-header .site-logo__link {
-    left: 2rem;
-  }
 }
 
 .site-logo img {
@@ -983,6 +978,9 @@ a {
   .hero__copy-wrapper {
     padding: 2rem;
   }
+}
+.hero__copy p {
+  text-wrap: pretty;
 }
 
 /*

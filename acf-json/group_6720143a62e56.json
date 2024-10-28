@@ -1,0 +1,56 @@
+{
+    "key": "group_6720143a62e56",
+    "title": "Sidebar",
+    "fields": [
+        {
+            "key": "field_6720143a6e533",
+            "label": "Navigation",
+            "name": "sidebar",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "about": "About",
+                "meetings": "Meetings",
+                "planning-and-permits": "Planning & Permits",
+                "current-work": "Current Work",
+                "administration": "Administration",
+                "contact": "Contact"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "side",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1730155774
+}
