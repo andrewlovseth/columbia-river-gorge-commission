@@ -1,0 +1,11 @@
+@use "./abstracts" as *;
+
+body.page,
+body.archive,
+body.blog {
+    .coming-soon__content {
+        @include mq(desktop-small) {
+            grid-column: 4 / span 10;
+        }
+    }
+}

@@ -119,6 +119,7 @@ body {
 }
 .site-content {
   min-height: 50vh;
+  padding: 3rem 0;
 }
 
 /*
@@ -144,14 +145,21 @@ a {
 }
 
 ::-moz-selection {
-  background: #c88338;
+  background: #438bb4;
   text-shadow: none;
 }
 
 ::selection {
-  background: #c88338;
+  background: #438bb4;
   color: white;
   text-shadow: none;
+}
+
+.page-title {
+  font-size: clamp(1.8019rem, 1.3993rem + 2.0131vw, 3.815rem);
+  color: #565a43;
+  font-family: "Lexend", sans-serif;
+  font-weight: 400;
 }
 
 /*
@@ -1329,4 +1337,32 @@ a {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+body.home .site-content {
+  padding: 0;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+@media only screen and (min-width: 62rem) {
+  body.page .coming-soon__content,
+  body.archive .coming-soon__content,
+  body.blog .coming-soon__content {
+    grid-column: 4/span 10;
+  }
 }

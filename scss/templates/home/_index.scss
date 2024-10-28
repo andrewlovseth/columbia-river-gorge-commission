@@ -5,3 +5,10 @@
 @forward "current-work";
 
 @forward "connect";
+
+@use "./abstracts" as *;
+body.home {
+    .site-content {
+        padding: 0;
+    }
+}

@@ -15,12 +15,19 @@ a {
 }
 
 ::-moz-selection {
-    background: $orange-500;
+    background: $blue-500;
     text-shadow: none;
 }
 
 ::selection {
-    background: $orange-500;
+    background: $blue-500;
     color: white;
     text-shadow: none;
+}
+
+.page-title {
+    font-size: $type-size-900;
+    color: $green-700;
+    font-family: $lexend;
+    font-weight: 400;
 }

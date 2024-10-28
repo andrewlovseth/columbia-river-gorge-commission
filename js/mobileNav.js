@@ -45,5 +45,12 @@ export function setupMobileNav() {
                 closeNav();
             }
         });
+
+        // Prevent default on main nav dropdown triggers
+        document.querySelectorAll(".main-nav__list-link").forEach((link) => {
+            link.addEventListener("click", (e) => {
+                e.preventDefault();
+            });
+        });
     });
 }
