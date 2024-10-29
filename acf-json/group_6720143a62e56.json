@@ -19,15 +19,15 @@
             "choices": {
                 "about": "About",
                 "meetings": "Meetings",
-                "planning-and-permits": "Planning & Permits",
-                "current-work": "Current Work",
+                "planning_and_permits": "Planning & Permits",
+                "current_work": "Current Work",
                 "administration": "Administration",
                 "contact": "Contact"
             },
             "default_value": false,
             "return_format": "value",
             "multiple": 0,
-            "allow_null": 0,
+            "allow_null": 1,
             "allow_in_bindings": 0,
             "ui": 0,
             "ajax": 0,
@@ -52,5 +52,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1730155774
+    "modified": 1730239658
 }

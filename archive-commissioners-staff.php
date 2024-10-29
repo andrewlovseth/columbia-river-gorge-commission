@@ -1,8 +1,20 @@
 <?php get_header(); ?>
 
-    <section class="coming-soon | content-grid">
-        <div class="coming-soon__content">  
-            <h1 class="page-title">Commissioners & Staff</h1>
+    <section class="page | content-grid">
+        <?php
+            $navigation = 'about';
+            $sidebar = $navigation . '_sidebar';
+            $args = [
+                'sidebar' => $sidebar,
+            ];
+
+            if($navigation) {
+                get_template_part('components/global/sidebar', null, $args);
+            }
+        ?>
+
+        <div class="page-content">  
+            <?php get_template_part('components/global/page-header'); ?>
         </div>
     </section>
 

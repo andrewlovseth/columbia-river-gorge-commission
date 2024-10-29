@@ -1,9 +1,24 @@
 <?php get_header(); ?>
 
-    <section class="coming-soon | content-grid">
-        <div class="coming-soon__content">  
-            <h1 class="page-title">News & Announcements</h1>
+    <section class="page | content-grid">
+        <?php
+            $navigation = 'contact';
+            $sidebar = $navigation . '_sidebar';
+            $args = [
+                'sidebar' => $sidebar,
+            ];
+
+            if($navigation) {
+                get_template_part('components/global/sidebar', null, $args);
+            }
+        ?>
+
+        <div class="page-content">  
+            <?php get_template_part('components/global/page-header'); ?>
         </div>
+        
     </section>
 
 <?php get_footer(); ?>
+
+

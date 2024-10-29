@@ -8,21 +8,13 @@
 // Templates and Page IDs without editor
 function bearsmith_disable_editor( $id = false ) {
 
-	$excluded_templates = array(
-		'templates/home.php',
-	);
-
-	$excluded_ids = array(
-		// 1,		
-	);
-
 	if( empty( $id ) )
 		return false;
 
-	$id = intval( $id );
 	$template = get_page_template_slug( $id );
 
-	return in_array( $id, $excluded_ids ) || in_array( $template, $excluded_templates );
+	// Only allow editor for page.php template
+	return $template !== 'page.php';
 }
 
 

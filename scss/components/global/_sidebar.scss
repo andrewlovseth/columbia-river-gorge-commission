@@ -1,0 +1,65 @@
+@use "./abstracts" as *;
+
+.sidebar {
+    display: none;
+
+    @include mq(desktop-small) {
+        position: sticky;
+        top: $spacing-600;
+        background: $orange-50;
+        padding: $spacing-500;
+        border: 1px solid $green-500;
+        align-self: start;
+        margin-bottom: $spacing-400;
+        display: block;
+    }
+
+    &__title {
+        font-size: $type-size-400;
+        font-weight: 400;
+        font-family: $lexend;
+        color: $green-700;
+        padding-bottom: $spacing-300;
+    }
+    &__menu {
+        padding: 0;
+        margin: 0;
+        line-height: 1em;
+        display: grid;
+        gap: $spacing-300;
+    }
+
+    &__item {
+    }
+
+    &__link {
+        display: block;
+        font-size: 1rem;
+        color: $orange-950;
+        font-weight: 550;
+
+        &:hover,
+        &.active {
+            text-decoration: underline;
+        }
+    }
+
+    &__header {
+        font-size: 0.675rem;
+        text-transform: uppercase;
+        color: rgba($orange-950, 0.5);
+        letter-spacing: 0.05em;
+        font-weight: 600;
+    }
+
+    &__divider {
+        padding: $spacing-200 0;
+        &::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: $green-100;
+        }
+    }
+}

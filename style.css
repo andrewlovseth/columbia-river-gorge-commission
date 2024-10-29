@@ -375,6 +375,106 @@ a {
     Version: 1.0
 
 */
+.sidebar {
+  display: none;
+}
+@media only screen and (min-width: 62rem) {
+  .sidebar {
+    position: sticky;
+    top: 2rem;
+    background: #fbf8ef;
+    padding: 1.5rem;
+    border: 1px solid #7e8260;
+    align-self: start;
+    margin-bottom: 1rem;
+    display: block;
+  }
+}
+.sidebar__title {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  font-weight: 400;
+  font-family: "Lexend", sans-serif;
+  color: #565a43;
+  padding-bottom: 0.75rem;
+}
+.sidebar__menu {
+  padding: 0;
+  margin: 0;
+  line-height: 1em;
+  display: grid;
+  gap: 0.75rem;
+}
+.sidebar__link {
+  display: block;
+  font-size: 1rem;
+  color: #381a10;
+  font-weight: 550;
+}
+.sidebar__link:hover, .sidebar__link.active {
+  text-decoration: underline;
+}
+.sidebar__header {
+  font-size: 0.675rem;
+  text-transform: uppercase;
+  color: rgba(56, 26, 16, 0.5);
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+.sidebar__divider {
+  padding: 0.5rem 0;
+}
+.sidebar__divider::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #e7e8df;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.page__featured-image {
+  aspect-ratio: 960/400;
+  margin-bottom: 1rem;
+}
+.page__featured-image img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.page__featured-image.empty {
+  background: #fafafa;
+  border: 3px dashed #dcdcdc;
+  display: grid;
+  place-items: center;
+  border-radius: 0.5rem;
+}
+.page__featured-image.empty p {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  color: #bdbdbd;
+  font-weight: 550;
+  font-style: italic;
+}
+
+.default-content p {
+  font-weight: 350;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
 .site-header .site-logo {
   position: relative;
 }
@@ -1358,9 +1458,22 @@ body.home .site-content {
 
 */
 @media only screen and (min-width: 62rem) {
-  body.page .coming-soon__content,
-  body.archive .coming-soon__content,
-  body.blog .coming-soon__content {
-    grid-column: 4/span 10;
+  body.page .sidebar,
+  body.archive .sidebar,
+  body.blog .sidebar {
+    margin-top: 4rem;
+    grid-column: 2/span 3;
+  }
+}
+body.page .page-content,
+body.archive .page-content,
+body.blog .page-content {
+  min-height: 80vh;
+}
+@media only screen and (min-width: 62rem) {
+  body.page .page-content,
+  body.archive .page-content,
+  body.blog .page-content {
+    grid-column: 5/span 9;
   }
 }
