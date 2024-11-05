@@ -25,9 +25,21 @@ get_header(); ?>
         <div class="page-content">
             <?php get_template_part('components/global/page-header'); ?>
 
+            <div class="page-body meetings">
+                <?php
+                    $copy = get_field('copy');
+                    $list_type = get_field('list_type');
+
+                ?>
+
+                <div class="meetings__copy | copy copy-2 flow">
+                    <?php echo $copy; ?>
+                </div>
 
 
-            <div class="page-body">
+                <?php get_template_part('templates/meetings/' . $list_type); ?>
+
+                
 
 
             </div>

@@ -1,0 +1,59 @@
+<div class="meetings__list">
+    <h3 class="meetings__list-header">Meeting List</h3>
+
+
+
+
+    <?php
+        $latest_meetings = new WP_Query([
+            'posts_per_page' => -1,
+            'post_status' => 'publish',
+            'post_type' => 'meeting',
+            'meta_key' => 'date',
+            'orderby' => 'meta_value',
+            'order' => 'DESC', // Changed to DESC to show most recent past meetings first
+            'meta_query' => [
+                [
+                    'key' => 'date',
+                    'value' => date('Ymd'),
+                    'compare' => '<', // Changed to < to get meetings before today
+                    'type' => 'DATE'
+                ]
+            ]
+        ]);
+
+        if ($latest_meetings->have_posts()) : ?>
+            <div class="connect__meetings-posts">
+                <?php while ($latest_meetings->have_posts()) : $latest_meetings->the_post(); ?>
+                    <article class="connect__meetings-post">
+                        <a class="connect__meetings-link" href="<?php the_permalink(); ?>">
+                            <?php
+                                $date = get_field('date');
+                                $time = get_field('time');
+                            ?>
+                            <div class="connect__meetings-date">
+                                <div class="connect__meetings-month"><?php echo date('M', strtotime($date)); ?></div>
+                                <div class="connect__meetings-day"><?php echo date('j', strtotime($date)); ?></div>
+                            </div>
+                            <div class="connect__meetings-info">
+                                <h4 class="connect__meetings-title"><?php the_title(); ?></h4>
+                                <div class="connect__meetings-time">
+                                    <p><?php echo $time; ?></p>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                <?php endwhile; ?>
+            </div>
+            <?php wp_reset_postdata(); ?>
+        <?php else : ?>
+            <div class="no-results">
+                <p>No past meetings available.</p>
+            </div>
+        <?php endif; ?>
+
+
+
+
+
+</div>

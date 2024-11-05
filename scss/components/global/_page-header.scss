@@ -1,5 +1,9 @@
 @use "./abstracts" as *;
 
+.page-content {
+    display: grid;
+    gap: $spacing-600;
+}
 .page-header {
 }
 

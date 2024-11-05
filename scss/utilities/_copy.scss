@@ -14,3 +14,10 @@
     font-size: 17px;
     line-height: 1.5;
 }
+
+.copy {
+    a {
+        text-decoration: underline;
+        color: $green-700;
+    }
+}

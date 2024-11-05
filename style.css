@@ -273,6 +273,11 @@ a {
   line-height: 1.5;
 }
 
+.copy a {
+  text-decoration: underline;
+  color: #565a43;
+}
+
 .container {
   container-type: inline-size;
 }
@@ -439,6 +444,11 @@ a {
     Version: 1.0
 
 */
+.page-content {
+  display: grid;
+  gap: 2rem;
+}
+
 .page__featured-image {
   aspect-ratio: 960/400;
   margin-bottom: 1rem;
@@ -1386,7 +1396,7 @@ a {
 .connect__meetings-title {
   padding-top: 0.25rem;
   font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
-  font-weight: 400;
+  font-weight: 550;
 }
 .connect__meetings-time {
   font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
@@ -1458,22 +1468,49 @@ body.home .site-content {
 
 */
 @media only screen and (min-width: 62rem) {
-  body.page .sidebar,
-  body.archive .sidebar,
-  body.blog .sidebar {
+  .sidebar {
     margin-top: 4rem;
     grid-column: 2/span 3;
   }
 }
-body.page .page-content,
-body.archive .page-content,
-body.blog .page-content {
+
+.page-content {
   min-height: 80vh;
 }
 @media only screen and (min-width: 62rem) {
-  body.page .page-content,
-  body.archive .page-content,
-  body.blog .page-content {
+  .page-content {
     grid-column: 5/span 9;
   }
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.single-meeting .page__featured-image {
+  display: none;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.meetings__list {
+  padding-top: 2rem;
+}
+.meetings__list-header {
+  color: #381a10;
+  font-size: clamp(1.125rem, 1.0375rem + 0.4375vw, 1.5625rem);
+  font-weight: 550;
+  border-bottom: 1px solid #381a10;
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
 }

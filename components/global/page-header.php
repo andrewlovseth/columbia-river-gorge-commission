@@ -1,5 +1,5 @@
 <?php
-    if(is_page()) {
+    if(is_page() || is_single()) {
         $title = get_the_title();
     } else if(get_post_type() === 'post') {
         $title = 'News & Announcements';

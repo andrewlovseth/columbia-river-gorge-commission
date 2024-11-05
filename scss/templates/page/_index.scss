@@ -1,19 +1,15 @@
 @use "./abstracts" as *;
 
-body.page,
-body.archive,
-body.blog {
-    .sidebar {
-        @include mq(desktop-small) {
-            margin-top: $spacing-800;
-            grid-column: 2 / span 3;
-        }
+.sidebar {
+    @include mq(desktop-small) {
+        margin-top: $spacing-800;
+        grid-column: 2 / span 3;
     }
+}
 
-    .page-content {
-        min-height: 80vh;
-        @include mq(desktop-small) {
-            grid-column: 5 / span 9;
-        }
+.page-content {
+    min-height: 80vh;
+    @include mq(desktop-small) {
+        grid-column: 5 / span 9;
     }
 }

@@ -1,0 +1,7 @@
+@use "./abstracts" as *;
+
+.single-meeting {
+    .page__featured-image {
+        display: none;
+    }
+}

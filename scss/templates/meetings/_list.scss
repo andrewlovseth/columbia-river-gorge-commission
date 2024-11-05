@@ -1,0 +1,15 @@
+@use "./abstracts" as *;
+.meetings {
+    &__list {
+        padding-top: $spacing-600;
+
+        &-header {
+            color: $orange-950;
+            font-size: $type-size-500;
+            font-weight: 550;
+            border-bottom: 1px solid $orange-950;
+            padding-bottom: $spacing-200;
+            margin-bottom: $spacing-600;
+        }
+    }
+}
