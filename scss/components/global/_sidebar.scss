@@ -5,13 +5,17 @@
 
     @include mq(desktop-small) {
         position: sticky;
-        top: $spacing-600;
+        top: 224px;
         background: $orange-50;
         padding: $spacing-500;
         border: 1px solid $green-500;
         align-self: start;
         margin-bottom: $spacing-400;
         display: block;
+    }
+
+    @include mq(desktop-x-large) {
+        top: 150px;
     }
 
     &__title {

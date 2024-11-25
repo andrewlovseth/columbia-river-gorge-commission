@@ -1,4 +1,8 @@
+@use "./abstracts" as *;
 .default-content {
+    font-family: $inter;
+    --flow-spacer: 1.5rem;
+
     p {
         font-weight: 350;
     }

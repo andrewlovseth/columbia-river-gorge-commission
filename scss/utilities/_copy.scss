@@ -20,4 +20,58 @@
         text-decoration: underline;
         color: $green-700;
     }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        margin: 0;
+        margin-block-end: 0;
+        font-weight: 550;
+
+        margin-block-start: 2.5rem;
+    }
+
+    h1 {
+        font-size: $type-size-700;
+    }
+
+    h2 {
+        font-size: $type-size-600;
+    }
+
+    h3 {
+        font-size: $type-size-500;
+    }
+
+    h4 {
+        font-size: $type-size-400;
+    }
+
+    h5 {
+        font-size: $type-size-300;
+    }
+
+    h6 {
+        font-size: $type-size-200;
+    }
+
+    .wp-block-quote {
+        border-left: 4px solid $green-700;
+        padding-left: $spacing-400;
+
+        & * {
+            font-size: 0.875em;
+        }
+    }
+
+    .wp-element-caption {
+        font-size: $type-size-300;
+        font-style: italic;
+        color: $gray-700;
+        margin-top: 4px;
+        text-align: right;
+    }
 }
