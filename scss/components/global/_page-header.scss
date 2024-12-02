@@ -1,15 +1,12 @@
 @use "./abstracts" as *;
 
-.page-content {
-    display: grid;
-    gap: $spacing-600;
-}
 .page-header {
+    padding-bottom: $spacing-600;
 }
 
 .page__featured-image {
     aspect-ratio: 960 / 400;
-    margin-bottom: $spacing-400;
+    margin-bottom: $spacing-500;
 
     img {
         object-fit: cover;

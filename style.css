@@ -6,7 +6,7 @@
     Version: 1.0
 
 */
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&display=swap");
 @font-face {
   font-family: "National Park";
   src: url("fonts/NationalPark-VariableVF.woff2") format("woff2");
@@ -491,14 +491,13 @@ a {
     Version: 1.0
 
 */
-.page-content {
-  display: grid;
-  gap: 2rem;
+.page-header {
+  padding-bottom: 2rem;
 }
 
 .page__featured-image {
   aspect-ratio: 960/400;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 .page__featured-image img {
   -o-object-fit: cover;
@@ -531,9 +530,6 @@ a {
 .default-content {
   font-family: "Inter", sans-serif;
   --flow-spacer: 1.5rem;
-}
-.default-content p {
-  font-weight: 350;
 }
 
 /*
@@ -1588,4 +1584,122 @@ body.home .site-content {
   border-bottom: 1px solid #381a10;
   padding-bottom: 0.5rem;
   margin-bottom: 2rem;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.commissioners,
+.staff {
+  padding-top: 4rem;
+}
+
+.person__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 2rem;
+}
+.person__header {
+  grid-column: 1/-1;
+  justify-content: flex-start;
+}
+.person__photo {
+  max-width: 10rem;
+  margin: 0 auto;
+}
+.person__photo a {
+  display: block;
+}
+.person__photo img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  aspect-ratio: 1/1;
+  border: 1px solid #565a43;
+}
+.person__meta {
+  padding-top: 0.75rem;
+  text-align: center;
+  display: grid;
+  gap: 0.5rem;
+}
+.person__name {
+  color: #565a43;
+  font-weight: 550;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+}
+.person__name a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.person__appointment, .person__term, .person__title {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  line-height: 1.1;
+  color: #381a10;
+  font-family: "Noto Serif", serif;
+  font-weight: 500;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.page-title__type {
+  display: block;
+  font-weight: 500;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+}
+
+.person-subtitle {
+  padding-top: 0.5rem;
+  font-weight: 550;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  color: #381a10;
+  font-family: "Noto Serif", serif;
+}
+.person-subtitle strong {
+  font-weight: 6 0;
+}
+
+.person-photo {
+  max-width: 12rem;
+  margin-bottom: 1rem;
+}
+.person-photo img {
+  border-radius: 50%;
+  border: 1px solid #565a43;
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.back-link {
+  margin-top: 1rem;
+  border-top: 1px solid #dcdcdc;
+  padding-top: 1rem;
+  display: block;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  font-weight: 550;
+  letter-spacing: 0.05em;
+  color: #565a43;
+}
+.back-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

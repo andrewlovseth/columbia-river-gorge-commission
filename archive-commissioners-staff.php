@@ -15,6 +15,12 @@
 
         <div class="page-content">  
             <?php get_template_part('components/global/page-header'); ?>
+
+            <?php get_template_part('templates/archive-commissioners-staff/info'); ?>
+
+            <?php get_template_part('templates/archive-commissioners-staff/commissioners'); ?>
+
+            <?php get_template_part('templates/archive-commissioners-staff/staff'); ?>
         </div>
     </section>
 

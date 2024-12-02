@@ -1,0 +1,23 @@
+{
+    "key": "ui_options_page_674e2b804c4a6",
+    "title": "Options (Commissioners & Staff)",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Options (Commissioners & Staff)",
+    "menu_slug": "commissioners-staff-options",
+    "parent_slug": "edit.php?post_type=commissioners-staff",
+    "advanced_configuration": 1,
+    "icon_url": "",
+    "menu_title": "",
+    "position": "",
+    "redirect": false,
+    "description": "",
+    "menu_icon": [],
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": 0,
+    "modified": 1733176268
+}

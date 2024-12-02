@@ -1,0 +1,51 @@
+@use "./abstracts" as *;
+
+.page-title__type {
+    display: block;
+    font-weight: 500;
+    font-size: $type-size-400;
+}
+
+.person-subtitle {
+    padding-top: $spacing-200;
+    font-weight: 550;
+    font-size: $type-size-400;
+    color: $orange-950;
+    font-family: $noto-serif;
+
+    strong {
+        font-weight: 6 00;
+    }
+}
+
+.person-photo {
+    max-width: 12rem;
+    margin-bottom: $spacing-400;
+
+    img {
+        border-radius: 50%;
+        border: 1px solid $green-700;
+        aspect-ratio: 1 / 1;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.back-link {
+    margin-top: $spacing-400;
+    border-top: 1px solid $gray-200;
+    padding-top: $spacing-400;
+    display: block;
+    margin-bottom: $spacing-400;
+    text-transform: uppercase;
+    font-size: $type-size-200;
+    font-weight: 550;
+    letter-spacing: 0.05em;
+    color: $green-700;
+
+    &:hover {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}

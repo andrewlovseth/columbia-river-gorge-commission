@@ -9,7 +9,15 @@
 ?>
 
 <div class="page-header">
-    <?php if(has_post_thumbnail()): ?>
+    <?php if(get_post_type() === 'commissioners-staff'): ?>
+        <div class="page__featured-image">
+            <?php 
+                $commissioners = get_field('commissioners_staff', 'options');
+                $featured_image = $commissioners['photo'];
+                echo wp_get_attachment_image($featured_image['ID'], 'full');
+            ?>
+        </div>
+    <?php elseif(has_post_thumbnail()): ?>
         <div class="page__featured-image">
             <?php the_post_thumbnail(); ?>
         </div>
