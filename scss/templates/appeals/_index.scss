@@ -1,0 +1,42 @@
+@use "./abstracts" as *;
+
+.appeals {
+    &__info {
+        margin-bottom: $spacing-700;
+    }
+
+    &__list {
+        display: grid;
+        gap: $spacing-400;
+        padding: $spacing-600;
+        background: $green-50;
+        border: 1px solid $green-200;
+
+        &-title {
+            display: block;
+            color: $green-900;
+
+            &::after {
+                background: $green-900;
+                content: "";
+                display: block;
+                height: 3px;
+                width: $spacing-600;
+                margin-top: $spacing-400;
+            }
+        }
+    }
+}
+
+.appeal {
+    a {
+        display: inline-block;
+        font-size: $type-size-300;
+        color: $green-900;
+        font-weight: 550;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

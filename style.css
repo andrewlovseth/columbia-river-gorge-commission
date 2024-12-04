@@ -159,6 +159,7 @@ a {
   font-size: clamp(1.8019rem, 1.3993rem + 2.0131vw, 3.815rem);
   color: #565a43;
   font-weight: 400;
+  font-family: "Lexend", sans-serif;
 }
 
 /*
@@ -530,6 +531,85 @@ a {
 .default-content {
   font-family: "Inter", sans-serif;
   --flow-spacer: 1.5rem;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.application {
+  border: 1px solid #d3d4c2;
+  border-radius: 0.25rem;
+  background-color: #f4f5f0;
+  font-family: "Inter", sans-serif;
+}
+.application__header {
+  padding: 1rem;
+  color: #565a43;
+}
+.application__header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d3d4c2;
+  padding-bottom: 0.5rem;
+}
+.application__body {
+  padding: 1rem;
+  padding-top: 0;
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  display: grid;
+  gap: 0.25rem;
+  align-items: start;
+}
+.application__body strong {
+  font-weight: 600;
+}
+.application__footer {
+  padding: 1rem;
+  padding-top: 0;
+}
+.application__number {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+}
+.application__status {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  font-weight: 550;
+}
+.application__decision {
+  background: #e7e8df;
+  border: 1px solid #b6b89e;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  color: #37392e;
+  display: grid;
+  gap: 0.25rem;
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+}
+.application__files {
+  border-top: 1px solid #d3d4c2;
+  padding-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+}
+.application__file {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  font-weight: 550;
+  color: #37392e;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.application__file svg {
+  width: 12px;
+}
+.application__file:hover {
+  text-decoration: underline;
 }
 
 /*
@@ -1416,7 +1496,7 @@ a {
 }
 .connect__news-title {
   font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
-  font-weight: 400;
+  font-weight: 500;
   text-decoration: underline;
   line-height: 1.25em;
 }
@@ -1432,7 +1512,7 @@ a {
   border-bottom: 1px solid #efefef;
   padding-bottom: 2rem;
 }
-.connect__meetings-link {
+.connect__meetings-post {
   display: grid;
   grid-template-columns: 3rem minmax(0, 1fr);
   gap: 1rem;
@@ -1469,11 +1549,34 @@ a {
   font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
   font-weight: 550;
 }
+.connect__meetings-link:hover {
+  text-decoration: underline;
+}
 .connect__meetings-time {
   font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
-  font-weight: 400;
-  color: #7c7c7c;
-  padding-top: 0.5rem;
+  font-weight: 500;
+  color: #565a43;
+  padding-top: 0.25rem;
+}
+.connect__meetings-agenda {
+  padding-top: 0.25rem;
+}
+.connect__meetings-agenda-file {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  font-weight: 550;
+  color: #37392e;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.connect__meetings-agenda-file svg {
+  width: 12px;
+}
+.connect__meetings-agenda-file svg path {
+  fill: #565a43;
+}
+.connect__meetings-agenda-file:hover {
+  text-decoration: underline;
 }
 .connect__newsletter {
   grid-area: newsletter;
@@ -1702,4 +1805,145 @@ body.home .site-content {
 .back-link:hover {
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.applications__list {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.appeals__info {
+  margin-bottom: 3rem;
+}
+.appeals__list {
+  display: grid;
+  gap: 1rem;
+  padding: 2rem;
+  background: #f4f5f0;
+  border: 1px solid #d3d4c2;
+}
+.appeals__list-title {
+  display: block;
+  color: #37392e;
+}
+.appeals__list-title::after {
+  background: #37392e;
+  content: "";
+  display: block;
+  height: 3px;
+  width: 2rem;
+  margin-top: 1rem;
+}
+
+.appeal a {
+  display: inline-block;
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  color: #37392e;
+  font-weight: 550;
+}
+.appeal a:hover {
+  text-decoration: underline;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.single-meeting .page-title {
+  font-size: clamp(1.6019rem, 1.3119rem + 1.45vw, 3.0519rem);
+}
+
+.meeting__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  font-weight: 550;
+  color: #37392e;
+  padding-bottom: 2rem;
+}
+.meeting__meta p {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.meeting__meta svg {
+  width: 1rem;
+  height: 1rem;
+}
+.meeting__meta svg path {
+  fill: #c88338;
+}
+.meeting__files {
+  padding-top: 0.75rem;
+  display: grid;
+  gap: 1rem;
+}
+.meeting__files-header {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  letter-spacing: 0.05em;
+  font-weight: 550;
+  color: #37392e;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-transform: uppercase;
+  text-decoration-thickness: 2px;
+}
+.meeting__file {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  font-weight: 550;
+  color: #37392e;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.meeting__file svg {
+  width: 12px;
+}
+.meeting__file svg path {
+  fill: #37392e;
+}
+.meeting__file:hover {
+  text-decoration: underline;
+}
+.meeting__agenda {
+  padding-bottom: 2rem;
+}
+.meeting__agenda-file {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  font-weight: 550;
+  color: #37392e;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.meeting__agenda-file svg {
+  width: 12px;
+}
+.meeting__agenda-file svg path {
+  fill: #c88338;
+}
+.meeting__agenda-file:hover {
+  text-decoration: underline;
 }

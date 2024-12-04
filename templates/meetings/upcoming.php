@@ -26,22 +26,36 @@
             <div class="connect__meetings-posts">
                 <?php while ($latest_meetings->have_posts()) : $latest_meetings->the_post(); ?>
                     <article class="connect__meetings-post">
-                        <a class="connect__meetings-link" href="<?php the_permalink(); ?>">
+                        
+                        <?php
+                            $date = get_field('date');
+                            $time = get_field('time');
+                        ?>
+                        <div class="connect__meetings-date">
+                            <div class="connect__meetings-month"><?php echo date('M', strtotime($date)); ?></div>
+                            <div class="connect__meetings-day"><?php echo date('j', strtotime($date)); ?></div>
+                        </div>
+
+                        <div class="connect__meetings-info">
+                            <h4 class="connect__meetings-title"><a class="connect__meetings-link" href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
+                            <div class="connect__meetings-time">
+                                <p><?php echo $time; ?></p>
+                            </div>
                             <?php
-                                $date = get_field('date');
-                                $time = get_field('time');
+                                $agenda = get_field('agenda');
+                                if($agenda) :
                             ?>
-                            <div class="connect__meetings-date">
-                                <div class="connect__meetings-month"><?php echo date('M', strtotime($date)); ?></div>
-                                <div class="connect__meetings-day"><?php echo date('j', strtotime($date)); ?></div>
-                            </div>
-                            <div class="connect__meetings-info">
-                                <h4 class="connect__meetings-title"><?php the_title(); ?></h4>
-                                <div class="connect__meetings-time">
-                                    <p><?php echo $time; ?></p>
+
+                                <div class="connect__meetings-agenda">
+                                    <a href="<?php echo $agenda['url']; ?>" class="connect__meetings-agenda-file" target="_blank">
+                                        <?php get_template_part('svg/icon-agenda'); ?>
+                                        <span class="connect__meetings-agenda-title"><?php echo $agenda['title']; ?></span>
+                                    </a>
                                 </div>
-                            </div>
-                        </a>
+
+                            <?php endif; ?>
+
+                        </div>
                     </article>
                 <?php endwhile; ?>
             </div>

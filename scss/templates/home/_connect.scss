@@ -92,7 +92,7 @@
 
         &-title {
             font-size: $type-size-300;
-            font-weight: 400;
+            font-weight: 500;
             text-decoration: underline;
             line-height: 1.25em;
         }
@@ -112,7 +112,7 @@
             }
         }
 
-        &-link {
+        &-post {
             display: grid;
             grid-template-columns: 3rem minmax(0, 1fr);
             gap: $spacing-400;
@@ -154,11 +154,40 @@
             font-weight: 550;
         }
 
+        &-link {
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
         &-time {
             font-size: $type-size-200;
-            font-weight: 400;
-            color: $gray-500;
-            padding-top: $spacing-200;
+            font-weight: 500;
+            color: $green-700;
+            padding-top: $spacing-100;
+        }
+        &-agenda {
+            padding-top: $spacing-100;
+            &-file {
+                font-size: $type-size-200;
+                font-weight: 550;
+                color: $green-900;
+                display: inline-flex;
+                align-items: center;
+                gap: $spacing-200;
+
+                svg {
+                    width: 12px;
+
+                    path {
+                        fill: $green-700;
+                    }
+                }
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
         }
     }
 

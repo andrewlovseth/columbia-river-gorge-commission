@@ -11,6 +11,8 @@ function bearsmith_disable_editor( $id = false ) {
 	$excluded_templates = array(
 		'templates/home.php',
 		'templates/meetings.php',
+		'templates/applications.php',
+		'templates/appeals.php',
 	);
 
 	$excluded_ids = array(

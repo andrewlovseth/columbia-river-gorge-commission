@@ -1,0 +1,96 @@
+@use "./abstracts" as *;
+
+.single-meeting {
+    .page-title {
+        font-size: $type-size-800;
+    }
+}
+
+.meeting {
+    &__meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $spacing-600;
+        font-size: $type-size-300;
+        font-weight: 550;
+        color: $green-900;
+        padding-bottom: $spacing-600;
+
+        p {
+            display: flex;
+            align-items: center;
+            gap: $spacing-100;
+        }
+
+        svg {
+            width: 1rem;
+            height: 1rem;
+
+            path {
+                fill: $orange-500;
+            }
+        }
+    }
+
+    &__files {
+        padding-top: $spacing-300;
+        display: grid;
+        gap: $spacing-400;
+
+        &-header {
+            font-size: $type-size-300;
+            letter-spacing: 0.05em;
+            font-weight: 550;
+            color: $green-900;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            text-transform: uppercase;
+            text-decoration-thickness: 2px;
+        }
+    }
+
+    &__file {
+        font-size: $type-size-300;
+        font-weight: 550;
+        color: $green-900;
+        display: inline-flex;
+        align-items: center;
+        gap: $spacing-200;
+
+        svg {
+            width: 12px;
+
+            path {
+                fill: $green-900;
+            }
+        }
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &__agenda {
+        padding-bottom: $spacing-600;
+        &-file {
+            font-size: $type-size-300;
+            font-weight: 550;
+            color: $green-900;
+            display: inline-flex;
+            align-items: center;
+            gap: $spacing-200;
+
+            svg {
+                width: 12px;
+
+                path {
+                    fill: $orange-500;
+                }
+            }
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
