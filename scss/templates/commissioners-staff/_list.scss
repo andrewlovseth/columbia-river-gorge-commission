@@ -62,4 +62,13 @@
         font-family: $noto-serif;
         font-weight: 500;
     }
+
+    &__position {
+        font-size: $type-size-200;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-weight: 600;
+        margin-bottom: -0.25rem;
+        color: $green-700;
+    }
 }

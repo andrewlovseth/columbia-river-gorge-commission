@@ -15,6 +15,8 @@
 
         <div class="page-content">  
             <?php get_template_part('components/global/page-header'); ?>
+ 
+            <?php get_template_part('templates/news/list'); ?> 
         </div>
         
     </section>

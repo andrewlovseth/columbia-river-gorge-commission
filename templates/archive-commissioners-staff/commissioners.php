@@ -1,6 +1,7 @@
 <?php
     $args = array(
         'post_type' => 'commissioners-staff',
+        'posts_per_page' => -1,
         'meta_key' => 'last_name',
         'orderby' => 'meta_value',
         'order' => 'ASC',
@@ -23,6 +24,7 @@
 
             <?php
                 $commissioner = get_field('commissioner');
+                $position = $commissioner['position'];
                 $term = $commissioner['term'];
                 $appointment = $commissioner['appointment'];
             ?>
@@ -42,9 +44,14 @@
                         <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
                     </h3>
 
+                    <?php if($position): ?>
+                        <p class="person__position"><?php echo $position; ?></p>
+                    <?php endif; ?>
+
                     <?php if($appointment): ?>
                         <p class="person__appointment"><?php echo $appointment; ?></p>
                     <?php endif; ?>
+
                     <?php if($term): ?>
 
                         <p class="person__term"><strong>Term:</strong> <?php echo $term; ?></p>

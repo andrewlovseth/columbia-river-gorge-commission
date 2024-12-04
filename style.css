@@ -320,6 +320,12 @@ a {
   margin-top: 4px;
   text-align: right;
 }
+.copy .aligncenter .wp-element-caption {
+  text-align: center;
+}
+.copy img {
+  border: 1px solid #dcdcdc;
+}
 
 .container {
   container-type: inline-size;
@@ -505,6 +511,7 @@ a {
      object-fit: cover;
   width: 100%;
   height: 100%;
+  border: 1px solid #dcdcdc;
 }
 .page__featured-image.empty {
   background: #fafafa;
@@ -1750,6 +1757,14 @@ body.home .site-content {
   font-family: "Noto Serif", serif;
   font-weight: 500;
 }
+.person__position {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-bottom: -0.25rem;
+  color: #565a43;
+}
 
 /*
 
@@ -1763,6 +1778,7 @@ body.home .site-content {
   display: block;
   font-weight: 500;
   font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  color: #c88338;
 }
 
 .person-subtitle {
@@ -1946,4 +1962,89 @@ body.home .site-content {
 }
 .meeting__agenda-file:hover {
   text-decoration: underline;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.news__post + .news__post {
+  margin-top: 2rem;
+  border-top: 1px solid #dcdcdc;
+  padding-top: 2rem;
+}
+.news__date {
+  display: flex;
+  gap: 0.5rem;
+  text-transform: uppercase;
+  color: #565a43;
+  font-weight: 700;
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  color: #c88338;
+  letter-spacing: 0.05em;
+}
+.news__title {
+  font-size: clamp(1.125rem, 1.0375rem + 0.4375vw, 1.5625rem);
+  font-weight: 550;
+  padding-bottom: 0.5rem;
+}
+.news__title .new {
+  display: inline-block;
+  font-size: clamp(0.64rem, 0.715rem - 0.0625vw, 0.7025rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000000;
+  padding: 0.125rem 0.375rem;
+  font-weight: 600;
+  background-color: #f0c41d;
+  border-radius: 0.25rem;
+  vertical-align: middle;
+}
+.news__link:hover {
+  text-decoration: underline;
+}
+
+.pagination {
+  margin-top: 2rem;
+  border-top: 2px solid #565a43;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+.pagination .page-numbers {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+  display: inline-block;
+}
+.pagination .page-numbers:not(.prev, .next) {
+  border: 1px solid #565a43;
+  aspect-ratio: 1/1;
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  text-align: center;
+  transition: all 200ms ease;
+}
+.pagination .page-numbers:not(.prev, .next):hover {
+  background-color: #565a43;
+  color: #ffffff;
+}
+.pagination .page-numbers.current {
+  background-color: #565a43;
+  color: #ffffff;
+}
+.pagination .page-numbers.prev:hover, .pagination .page-numbers.next:hover {
+  text-decoration: underline;
+}
+
+.single-post .page-header .news__date {
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+}
+.single-post .page-title {
+  font-size: clamp(1.6019rem, 1.3119rem + 1.45vw, 3.0519rem);
 }

@@ -10,9 +10,14 @@
 
         $term = $commissioner['term'];
         $appointment = $commissioner['appointment'];
+        $position = $commissioner['position'];
+
+        if($position) {
+            $appointment = $position . ' | ' . $appointment;
+        }
 
         if($term) {
-            $subtitle = $appointment . ' | <strong>Term:</strong> ' . $term;
+            $subtitle = $appointment . ' | Term: ' . $term;
         } else {
             $subtitle = $appointment;
         }
@@ -22,8 +27,6 @@
         $staff = get_field('staff');    
         $subtitle = $staff['title'];
     }
-
-
 
 ?>
 

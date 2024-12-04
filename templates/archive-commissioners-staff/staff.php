@@ -2,6 +2,7 @@
     $args = array(
         'post_type' => 'commissioners-staff',
         'meta_key' => 'last_name',
+        'posts_per_page' => -1,
         'orderby' => 'meta_value',
         'order' => 'ASC',
         'meta_query' => array(
