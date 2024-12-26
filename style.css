@@ -161,6 +161,9 @@ a {
   font-weight: 400;
   font-family: "Lexend", sans-serif;
 }
+.page-title.small {
+  font-size: clamp(1.4238rem, 1.2203rem + 1.0175vw, 2.4413rem);
+}
 
 /*
 
@@ -799,6 +802,14 @@ a {
     font-size: 0.875rem;
   }
 }
+.admin-nav__list-item.search-container, .admin-nav__list-item.translate {
+  display: none;
+}
+@media only screen and (min-width: 62rem) {
+  .admin-nav__list-item.search-container, .admin-nav__list-item.translate {
+    display: block;
+  }
+}
 
 /*
 
@@ -871,6 +882,25 @@ a {
   padding: 0;
   display: grid;
   gap: 0.5rem;
+}
+.mobile-nav .search .mobile-nav__link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.mobile-nav .search .mobile-nav__link svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+  fill: #ffffff;
+}
+.mobile-nav .translate a.glink span {
+  font-size: 0.875rem !important;
+  color: #fbf8ef;
+}
+.mobile-nav .translate a.glink.gt-current-lang {
+  font-weight: 400 !important;
+  display: none;
 }
 .mobile-nav__link {
   color: #fbf8ef;
@@ -995,6 +1025,124 @@ a {
   #administration-dropdown-menu {
     right: -62%;
   }
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.search-toggle svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+  fill: #ffffff;
+}
+.search-modal {
+  position: absolute;
+  top: 2.5rem;
+  right: -0.5rem;
+  background: #fbf8ef;
+  border: 1px solid #7e8260;
+  border-radius: 4px;
+  box-shadow: rgba(50, 50, 93, 0.4) 0px 40px 60px -12px, rgba(0, 0, 0, 0.25) 0px 18px 36px -18px;
+  padding: 1rem;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0;
+  transition: all 400ms ease 50ms;
+  width: 80vw;
+  transform: translateY(-1rem);
+}
+@media only screen and (min-width: 48rem) {
+  .search-modal {
+    width: 30rem;
+  }
+}
+.search-close {
+  position: absolute;
+  top: -0.6125rem;
+  right: -0.6125rem;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 1px solid #565a43;
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-close:hover {
+  cursor: pointer;
+}
+.search-close svg {
+  width: 0.5rem;
+  height: 0.5rem;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.search-close svg rect {
+  fill: #565a43;
+}
+.search-form {
+  display: flex;
+  width: 100%;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+  font-size: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+  font-weight: 500;
+  line-height: 1em;
+  transition: all 200ms ease;
+  color: #565a43;
+  padding-bottom: 0.5rem;
+}
+.search-input::-webkit-input-placeholder {
+  color: #7e8260;
+}
+.search-input::-moz-placeholder {
+  color: #7e8260;
+}
+.search-input:-moz-placeholder {
+  color: #7e8260;
+}
+.search-input:-ms-input-placeholder {
+  color: #7e8260;
+}
+.search-input:focus, .search-input:active {
+  outline: none;
+  border-bottom-color: rgba(0, 0, 0, 0.75);
+}
+.search-submit {
+  border: none;
+  background: #565a43;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  padding: 0.375rem 0.75rem;
+  border-radius: 4px;
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  transition: all 200ms ease;
+}
+.search-submit:hover {
+  cursor: pointer;
+}
+.search-submit:focus, .search-submit:active {
+  outline: none;
+}
+.search-container.show .search-modal {
+  opacity: 1;
+  z-index: 50;
+  pointer-events: unset;
+  transform: translateY(0);
 }
 
 /*
@@ -2047,4 +2195,135 @@ body.home .site-content {
 }
 .single-post .page-title {
   font-size: clamp(1.6019rem, 1.3119rem + 1.45vw, 3.0519rem);
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+body.search .page-header {
+  padding-bottom: 2rem;
+}
+body.search .page-title {
+  text-align: center;
+  padding-bottom: 2rem;
+}
+body.search .search-results-count {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 550;
+  color: #565a43;
+  margin-bottom: 2rem;
+}
+@media only screen and (min-width: 62rem) {
+  body.search .site-content {
+    min-height: 80vh;
+  }
+}
+@media only screen and (min-width: 48rem) {
+  body.search .site-content .content-grid > * {
+    grid-column: 3/span 6;
+  }
+}
+@media only screen and (min-width: 62rem) {
+  body.search .site-content .content-grid > * {
+    grid-column: 4/span 8;
+  }
+}
+
+.search-result {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: 1rem;
+}
+@media only screen and (min-width: 62rem) {
+  .search-result {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+.search-result + .search-result {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #dcdcdc;
+}
+.search-result__image {
+  aspect-ratio: 4/3;
+}
+.search-result__image img {
+  border-radius: 0.125rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.search-result__image-placeholder {
+  background: radial-gradient(circle at 100% 100%, #9a9e7d, #61664a);
+  border-radius: 0.125rem;
+  width: 100%;
+  height: 100%;
+}
+.search-result__sub-header {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  font-weight: 550;
+  color: #c88338;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+.search-result__title {
+  font-size: clamp(1.125rem, 1.0375rem + 0.4375vw, 1.5625rem);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+.search-result__title a {
+  color: #565a43;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.search-result__link {
+  margin-top: 0.5rem;
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+}
+.search-result__link a {
+  color: #7e8260;
+  display: inline-block;
+  background-color: #f4f5f0;
+  border-radius: 0.125rem;
+  border: 1px solid #e7e8df;
+  line-height: 1;
+  padding: 0.25rem 0.25rem;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.search-result__link a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.search-result .copy strong {
+  font-weight: 550;
+}
+.search-result__staff .search-result__image {
+  aspect-ratio: 1/1;
+}
+.search-result__staff .search-result__image img {
+  border-radius: 50%;
+}
+.search-result__meeting .search-result__image-placeholder {
+  background: radial-gradient(circle at 100% 100%, #d19f4e, #b0672f);
+}
+.search-result__meeting .meeting__meta {
+  padding-bottom: 1rem;
+}
+.search-result__meeting .meeting__agenda {
+  padding-bottom: 0;
 }

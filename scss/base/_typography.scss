@@ -30,4 +30,8 @@ a {
     color: $green-700;
     font-weight: 400;
     font-family: $lexend;
+
+    &.small {
+        font-size: $type-size-700;
+    }
 }

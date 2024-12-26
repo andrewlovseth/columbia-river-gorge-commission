@@ -83,3 +83,14 @@ function bearsmith_remove_wp_embed_js() {
     }
 }
 add_action('init', 'bearsmith_remove_wp_embed_js');
+
+
+function bearsmith_search_form( $form ) {
+    $form = '<form role="search" method="get" id="search-form" class="search-form" action="' . home_url( '/' ) . '" >
+    <input type="text" value="' . get_search_query() . '" name="s" id="s" class="search-input" placeholder="Search by keyword" />
+    <input type="submit" id="search-submit" class="search-submit" value="'. esc_attr__( 'Search' ) .'" />
+    </form>';
+ 
+    return $form;
+}
+add_filter( 'get_search_form', 'bearsmith_search_form' );

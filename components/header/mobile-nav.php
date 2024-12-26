@@ -47,5 +47,23 @@
         <?php endwhile; ?>
 
     <?php endif; ?>
+
+    <div class="mobile-nav__group">
+        <h3 class="mobile-nav__header">Tools</h3>
+
+        <ul class="mobile-nav__list" role="nav">
+            <li class="mobile-nav__list-item search">
+                <a class="mobile-nav__link" href="<?php echo site_url('/?s='); ?>">
+                    <?php get_template_part('svg/icon-search'); ?>
+                    Search
+                </a>
+            </li>
+
+            <li class="mobile-nav__list-item translate">
+                 <?php echo do_shortcode('[gt-link lang="en" label="English" widget_look="flags_name"]'); ?>
+                 <?php echo do_shortcode('[gt-link lang="es" label="Español" widget_look="flags_name"]'); ?>
+            </li>
+        </ul>
+    </div>
     
 </div>

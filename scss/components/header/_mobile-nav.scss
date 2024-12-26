@@ -66,6 +66,34 @@
         gap: $spacing-200;
     }
 
+    .search {
+        .mobile-nav__link {
+            display: flex;
+            align-items: center;
+            gap: $spacing-200;
+
+
+            svg {
+                display: block;
+                width: 12px;
+                height: 12px;
+                fill: $gray-0;
+            }
+        }
+    }
+    
+    .translate {
+        a.glink span {
+            font-size: 0.875rem !important;
+            color: $orange-50;
+        }
+
+        a.glink.gt-current-lang {
+            font-weight: 400 !important;
+            display: none;
+        }
+    }
+
     &__link {
         color: $orange-50;
         font-size: 0.875rem;
