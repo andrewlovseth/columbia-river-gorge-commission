@@ -10,7 +10,10 @@ $args = array(
             'value' => 'decided',
             'compare' => '='
         )
-    )
+    ),
+    'meta_key' => 'decision_date',
+    'orderby' => 'meta_value',
+    'order' => 'DESC'
 );
 
 $decided_applications = new WP_Query($args);
