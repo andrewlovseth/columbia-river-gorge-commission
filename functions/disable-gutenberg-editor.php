@@ -13,6 +13,7 @@ function bearsmith_disable_editor( $id = false ) {
 		'templates/meetings.php',
 		'templates/applications.php',
 		'templates/appeals.php',
+		'templates/contact.php',
 	);
 
 	$excluded_ids = array(

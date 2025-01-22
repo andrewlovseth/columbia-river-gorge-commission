@@ -19,6 +19,24 @@
     }
 }
 
+.person-email {
+    margin-top: $spacing-200;
+
+    &__link {
+        color: $orange-500;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+.person-phone {
+    margin-top: $spacing-100;
+
+    &__link {
+        color: $green-700;
+    }
+}
+
 .person-photo {
     max-width: 12rem;
     margin-bottom: $spacing-400;

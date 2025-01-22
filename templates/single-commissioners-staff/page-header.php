@@ -4,6 +4,8 @@
     $featured_image = $commissioners['photo'];
     $title = get_the_title();
 
+    $email = get_field('email');
+
     $type = get_field('type');
     if($type['value'] === 'commissioner') {
         $commissioner = get_field('commissioner');
@@ -26,6 +28,7 @@
     if($type['value'] === 'staff') {
         $staff = get_field('staff');    
         $subtitle = $staff['title'];
+        $phone = $staff['phone'];
     }
 
 ?>
@@ -37,11 +40,22 @@
         </div>
     <?php endif; ?>
 
-    
-
     <h1 class="page-title">
         <span class="page-title__type"><?php echo $type['label']; ?></span>
         <?php echo $title; ?>
     </h1>
+    
     <h2 class="person-subtitle"><?php echo $subtitle; ?></h2>
+
+    <?php if($email): ?>
+        <div class="person-email">
+            <a class="person-email__link" href="mailto:<?php echo $email; ?>"><?php echo $email; ?></a>
+        </div>
+    <?php endif; ?>
+
+    <?php if($phone): ?>
+        <div class="person-phone">
+            <a class="person-phone__link" href="tel:<?php echo $phone; ?>"><?php echo $phone; ?></a>
+        </div>
+    <?php endif; ?>
 </div>

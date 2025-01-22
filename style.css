@@ -1940,6 +1940,22 @@ body.home .site-content {
   font-weight: 6 0;
 }
 
+.person-email {
+  margin-top: 0.5rem;
+}
+.person-email__link {
+  color: #c88338;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.person-phone {
+  margin-top: 0.25rem;
+}
+.person-phone__link {
+  color: #565a43;
+}
+
 .person-photo {
   max-width: 12rem;
   margin-bottom: 1rem;
@@ -2326,4 +2342,42 @@ body.search .search-results-count {
 }
 .search-result__meeting .meeting__agenda {
   padding-bottom: 0;
+}
+
+/*
+
+    Theme Name: Columbia River Gorge Commission
+    Theme URI: https://www.gorgecommission.org/
+    Description: Version 1.0 of Columbia River Gorge Commission
+    Version: 1.0
+
+*/
+.contact {
+  display: grid;
+  gap: 2rem;
+}
+@media only screen and (min-width: 48rem) {
+  .contact {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+.contact__map {
+  aspect-ratio: 4/3;
+}
+.contact__map iframe {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.contact .copy .contact__header {
+  margin-top: 0;
+  padding-bottom: 0.25rem;
+  color: #565a43;
+}
+.contact__item + .contact__item {
+  margin-top: 2rem;
+}
+.contact .copy .contact__link {
+  color: #c88338;
 }
