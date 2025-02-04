@@ -9,12 +9,12 @@
         grid-template-areas:
             "news"
             "meetings"
-            "newsletter";
+            "mailing-list";
 
         @include mq(desktop-small) {
             grid-template-areas:
                 "news meetings"
-                "newsletter newsletter";
+                "mailing-list mailing-list";
             grid-template-columns: repeat(2, minmax(0, 1fr));
         }
     }
@@ -191,8 +191,8 @@
         }
     }
 
-    &__newsletter {
-        grid-area: newsletter;
+    &__mailing-list {
+        grid-area: mailing-list;
 
         &-form {
             width: 100%;

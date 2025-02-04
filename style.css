@@ -1579,11 +1579,11 @@ a {
 .connect__wrapper {
   display: grid;
   gap: 1rem;
-  grid-template-areas: "news" "meetings" "newsletter";
+  grid-template-areas: "news" "meetings" "mailing-list";
 }
 @media only screen and (min-width: 62rem) {
   .connect__wrapper {
-    grid-template-areas: "news meetings" "newsletter newsletter";
+    grid-template-areas: "news meetings" "mailing-list mailing-list";
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1733,27 +1733,27 @@ a {
 .connect__meetings-agenda-file:hover {
   text-decoration: underline;
 }
-.connect__newsletter {
-  grid-area: newsletter;
+.connect__mailing-list {
+  grid-area: mailing-list;
 }
-.connect__newsletter-form {
+.connect__mailing-list-form {
   width: 100%;
   display: grid;
   gap: 0.5rem;
   grid-template-columns: 1fr auto;
 }
-.connect__newsletter-email {
+.connect__mailing-list-email {
   border: 1px solid #e7d2a0;
   padding: 0.75rem;
 }
-.connect__newsletter-submit {
+.connect__mailing-list-submit {
   border: 1px solid #934c2a;
   background-color: #c88338;
   color: #ffffff;
   padding: 0 1rem;
   transition: all 150ms ease-in-out;
 }
-.connect__newsletter-submit:hover {
+.connect__mailing-list-submit:hover {
   background-color: #934c2a;
   cursor: pointer;
 }
@@ -2380,4 +2380,20 @@ body.search .search-results-count {
 }
 .contact .copy .contact__link {
   color: #c88338;
+}
+
+.connect__mailing-list-message {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+.connect__mailing-list-message--success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.connect__mailing-list-message--error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
 }

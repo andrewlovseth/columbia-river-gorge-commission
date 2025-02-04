@@ -14,6 +14,6 @@
 
         <?php get_template_part('templates/home/meetings'); ?>
 
-        <?php get_template_part('templates/home/newsletter'); ?>
+        <?php get_template_part('templates/home/mailing-list'); ?>
     </div>
 </section>
