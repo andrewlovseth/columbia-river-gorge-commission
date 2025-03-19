@@ -50,7 +50,7 @@
                                     </a>
                                 </div>
                             <?php else: ?>
-                                <p class="no-agenda">Agenda will be uploaded when final.</p>
+                                <p class="no-agenda">Agenda will be uploaded when finalized.</p>
                             <?php endif; ?>
 
                         </div>
