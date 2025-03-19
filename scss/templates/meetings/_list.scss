@@ -12,4 +12,16 @@
             margin-bottom: $spacing-600;
         }
     }
+
+    .no-agenda {
+        font-size: $type-size-200;
+        color: $gray-500;
+        font-style: italic;
+    }
+
+    .connect__meetings-agenda-file svg {
+        path {
+            fill: $orange-500;
+        }
+    }
 }

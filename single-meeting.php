@@ -60,20 +60,26 @@ get_header(); ?>
                         <?php the_content(); ?>
                     </div>
                 <?php endwhile; endif; ?>
+    
+                <div class="meeting__agenda">
+                    <h3 class="meeting__agenda-header">Agenda</h3>
 
-                <?php
-                    $agenda = get_field('agenda');
-                    if($agenda) :
-                ?>
-
-                    <div class="meeting__agenda">
+                    <?php
+                        $agenda = get_field('agenda');
+                        if($agenda) :
+                    ?>
+                    
                         <a href="<?php echo $agenda['url']; ?>" class="meeting__agenda-file" target="_blank">
                             <?php get_template_part('svg/icon-agenda'); ?>
                             <span class="meeting__agenda-title"><?php echo $agenda['title']; ?></span>
                         </a>
-                    </div>
 
-                <?php endif; ?>
+                    <?php else: ?>
+
+                        <p class="no-agenda">Agenda will be uploaded when final.</p>
+                        
+                    <?php endif; ?>
+                </div>
 
                 <?php if(have_rows('files')): ?>
 

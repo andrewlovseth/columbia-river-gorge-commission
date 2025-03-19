@@ -3,7 +3,7 @@
 
     <?php
         $latest_meetings = new WP_Query([
-            'posts_per_page' => 5,
+            'posts_per_page' => 3,
             'post_status' => 'publish',
             'post_type' => 'meeting',
             'meta_key' => 'date',
@@ -49,7 +49,8 @@
                                         <span class="connect__meetings-agenda-title"><?php echo $agenda['title']; ?></span>
                                     </a>
                                 </div>
-
+                            <?php else: ?>
+                                <p class="no-agenda">Agenda will be uploaded when final.</p>
                             <?php endif; ?>
 
                         </div>

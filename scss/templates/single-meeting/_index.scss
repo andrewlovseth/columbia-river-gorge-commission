@@ -61,7 +61,7 @@
             width: 12px;
 
             path {
-                fill: $green-900;
+                fill: $orange-500;
             }
         }
 
@@ -72,6 +72,25 @@
 
     &__agenda {
         padding-bottom: $spacing-600;
+
+        &-header {
+            font-size: $type-size-300;
+            letter-spacing: 0.05em;
+            font-weight: 550;
+            color: $green-900;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            text-transform: uppercase;
+            text-decoration-thickness: 2px;
+            margin-bottom: $spacing-200;
+        }
+
+        .no-agenda {
+            font-size: $type-size-300;
+            color: $gray-500;
+            font-style: italic;
+        }
+
         &-file {
             font-size: $type-size-300;
             font-weight: 550;

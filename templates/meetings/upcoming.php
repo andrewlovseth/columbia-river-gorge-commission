@@ -53,6 +53,8 @@
                                     </a>
                                 </div>
 
+                            <?php else: ?>
+                                <p class="no-agenda">Agenda will be uploaded when final.</p>
                             <?php endif; ?>
 
                         </div>

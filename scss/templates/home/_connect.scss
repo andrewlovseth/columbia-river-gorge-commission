@@ -189,6 +189,12 @@
                 }
             }
         }
+
+        .no-agenda {
+            font-size: $type-size-200;
+            color: $gray-500;
+            font-style: italic;
+        }
     }
 
     &__mailing-list {
