@@ -1953,6 +1953,28 @@ body.home .site-content {
   font-weight: 6 0;
 }
 
+.person-committees {
+  padding-top: 0.5rem;
+}
+.person-committees__label {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #565a43;
+  margin-right: 0.25rem;
+  letter-spacing: 0.05em;
+}
+.person-committees__item {
+  font-size: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+  display: inline-block;
+  padding: 0.125rem 0.25rem;
+  background-color: #fbf8ef;
+  border-radius: 0.125rem;
+  border: 1px solid #e7d2a0;
+  color: #783e28;
+  margin-right: 0.25rem;
+}
+
 .person-email {
   margin-top: 0.5rem;
 }

@@ -1,7 +1,6 @@
 <?php 
 
     $phone = get_field('phone');
-    $fax = get_field('fax');
     $email = get_field('email');
     $address = get_field('address');
 
@@ -14,15 +13,6 @@
             <a class="contact__link" href="tel:<?php echo $phone; ?>"><?php echo $phone; ?></a>
         </div>
     <?php endif; ?> 
-
-    <?php if($fax): ?>
-        <div class="contact__item">
-            <h4 class="contact__header">Fax</h4>
-            <a class="contact__link" href="tel:<?php echo $fax; ?>"><?php echo $fax; ?></a>
-        </div>
-    <?php endif; ?> 
-
-
 
     <?php if($email): ?>
         <div class="contact__item">
