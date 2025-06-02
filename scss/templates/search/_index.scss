@@ -1,7 +1,6 @@
 @use "./abstracts" as *;
 
 body.search {
-
     .page-header {
         padding-bottom: $spacing-600;
     }
@@ -9,7 +8,6 @@ body.search {
     .page-title {
         text-align: center;
         padding-bottom: $spacing-600;
-
     }
 
     .search-results-count {
@@ -17,7 +15,7 @@ body.search {
         text-transform: uppercase;
         letter-spacing: 0.05em;
         font-weight: 550;
-        color: $green-700;  
+        color: $green-700;
         margin-bottom: $spacing-600;
     }
 
@@ -119,8 +117,6 @@ body.search {
                 text-underline-offset: 2px;
             }
         }
-
-
     }
 
     .copy {
@@ -132,9 +128,6 @@ body.search {
     &__staff {
         .search-result__image {
             aspect-ratio: 1 / 1;
-            img {
-                border-radius: 50%;
-            }
         }
     }
 
@@ -142,7 +135,7 @@ body.search {
         .search-result__image-placeholder {
             background: radial-gradient(circle at 100% 100%, $orange-400, $orange-600);
         }
-        
+
         .meeting__meta {
             padding-bottom: $spacing-400;
         }
@@ -151,5 +144,4 @@ body.search {
             padding-bottom: 0;
         }
     }
-
 }
