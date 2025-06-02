@@ -1891,7 +1891,6 @@ body.home .site-content {
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
-  border-radius: 50%;
   aspect-ratio: 1/1;
   border: 1px solid #565a43;
 }
@@ -1996,7 +1995,6 @@ body.home .site-content {
   margin-bottom: 1rem;
 }
 .person-photo img {
-  border-radius: 50%;
   border: 1px solid #565a43;
   aspect-ratio: 1/1;
   width: 100%;
@@ -2381,9 +2379,6 @@ body.search .search-results-count {
 }
 .search-result__staff .search-result__image {
   aspect-ratio: 1/1;
-}
-.search-result__staff .search-result__image img {
-  border-radius: 50%;
 }
 .search-result__meeting .search-result__image-placeholder {
   background: radial-gradient(circle at 100% 100%, #d19f4e, #b0672f);
