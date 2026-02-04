@@ -2,6 +2,8 @@
 
 .notices {
     margin-bottom: var(--spacing-400);
+    display: grid;
+    gap: var(--spacing-400);
 }
 
 .notice {

@@ -1,8 +1,8 @@
 import { watch } from "fs";
 import { compileCSS, SCSS_ENTRIES } from "./build.ts";
 
-const WORDPRESS_URL = "https://gorgecommission.local";
-const WORDPRESS_ALIASES = ["https://gorgecommission.local"];
+const WORDPRESS_URL = "https://gorgecommission.dev";
+const WORDPRESS_ALIASES = ["https://gorgecommission.dev"];
 const DEV_PORT = parseInt(process.env.PORT || "3030", 10);
 
 // Track connected WebSocket clients
