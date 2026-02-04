@@ -37,9 +37,13 @@
 
 <div class="page-header">
     <?php if(has_post_thumbnail()): ?>
-        <div class="person-photo">
+        <figure class="person-photo">
             <?php the_post_thumbnail('medium'); ?>
-        </div>
+            <?php $caption = get_the_post_thumbnail_caption(); ?>
+            <?php if($caption): ?>
+                <figcaption class="person-photo__caption"><?php echo $caption; ?></figcaption>
+            <?php endif; ?>
+        </figure>
     <?php endif; ?>
 
     <h1 class="page-title">

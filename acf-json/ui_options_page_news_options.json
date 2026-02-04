@@ -1,0 +1,23 @@
+{
+    "key": "ui_options_page_news_options",
+    "title": "News Options",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "News Options",
+    "menu_slug": "news-options",
+    "parent_slug": "edit.php",
+    "advanced_configuration": 1,
+    "icon_url": "",
+    "menu_title": "News Options",
+    "position": 10,
+    "redirect": false,
+    "description": "Configure the News & Announcements archive page",
+    "menu_icon": [],
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "news-options",
+    "autoload": 0,
+    "modified": 1738700000
+}

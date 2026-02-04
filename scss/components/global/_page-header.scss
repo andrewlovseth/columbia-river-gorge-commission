@@ -15,6 +15,14 @@
         border: 1px solid var(--gray-200);
     }
 
+    &-caption {
+        margin-top: var(--spacing-200);
+        font-size: var(--type-size-200);
+        color: var(--gray-600);
+        font-style: italic;
+        line-height: 1.4;
+    }
+
     &.empty {
         background: var(--gray-50);
         border: 3px dashed var(--gray-200);
