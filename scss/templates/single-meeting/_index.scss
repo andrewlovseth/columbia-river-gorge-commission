@@ -2,7 +2,7 @@
 
 .single-meeting {
     .page-title {
-        font-size: $type-size-800;
+        font-size: var(--type-size-800);
     }
 }
 
@@ -10,16 +10,16 @@
     &__meta {
         display: flex;
         flex-wrap: wrap;
-        gap: $spacing-600;
-        font-size: $type-size-300;
+        gap: var(--spacing-600);
+        font-size: var(--type-size-300);
         font-weight: 550;
-        color: $green-900;
-        padding-bottom: $spacing-600;
+        color: var(--green-900);
+        padding-bottom: var(--spacing-600);
 
         p {
             display: flex;
             align-items: center;
-            gap: $spacing-100;
+            gap: var(--spacing-100);
         }
 
         svg {
@@ -27,21 +27,21 @@
             height: 1rem;
 
             path {
-                fill: $orange-500;
+                fill: var(--orange-500);
             }
         }
     }
 
     &__files {
-        padding-top: $spacing-300;
+        padding-top: var(--spacing-300);
         display: grid;
-        gap: $spacing-400;
+        gap: var(--spacing-400);
 
         &-header {
-            font-size: $type-size-300;
+            font-size: var(--type-size-300);
             letter-spacing: 0.05em;
             font-weight: 550;
-            color: $green-900;
+            color: var(--green-900);
             text-decoration: underline;
             text-underline-offset: 4px;
             text-transform: uppercase;
@@ -50,18 +50,18 @@
     }
 
     &__file {
-        font-size: $type-size-300;
+        font-size: var(--type-size-300);
         font-weight: 550;
-        color: $green-900;
+        color: var(--green-900);
         display: inline-flex;
         align-items: center;
-        gap: $spacing-200;
+        gap: var(--spacing-200);
 
         svg {
             width: 12px;
 
             path {
-                fill: $orange-500;
+                fill: var(--orange-500);
             }
         }
 
@@ -71,39 +71,39 @@
     }
 
     &__agenda {
-        padding-bottom: $spacing-600;
+        padding-bottom: var(--spacing-600);
 
         &-header {
-            font-size: $type-size-300;
+            font-size: var(--type-size-300);
             letter-spacing: 0.05em;
             font-weight: 550;
-            color: $green-900;
+            color: var(--green-900);
             text-decoration: underline;
             text-underline-offset: 4px;
             text-transform: uppercase;
             text-decoration-thickness: 2px;
-            margin-bottom: $spacing-200;
+            margin-bottom: var(--spacing-200);
         }
 
         .no-agenda {
-            font-size: $type-size-300;
-            color: $gray-500;
+            font-size: var(--type-size-300);
+            color: var(--gray-500);
             font-style: italic;
         }
 
         &-file {
-            font-size: $type-size-300;
+            font-size: var(--type-size-300);
             font-weight: 550;
-            color: $green-900;
+            color: var(--green-900);
             display: inline-flex;
             align-items: center;
-            gap: $spacing-200;
+            gap: var(--spacing-200);
 
             svg {
                 width: 12px;
 
                 path {
-                    fill: $orange-500;
+                    fill: var(--orange-500);
                 }
             }
 

@@ -3,7 +3,7 @@
 .applications {
     &__list {
         display: grid;
-        gap: $spacing-400;
+        gap: var(--spacing-400);
         align-items: start;
     }
 }

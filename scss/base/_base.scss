@@ -12,6 +12,6 @@ body {
 
     &-content {
         min-height: 50vh;
-        padding: $spacing-700 0;
+        padding: var(--spacing-700) 0;
     }
 }

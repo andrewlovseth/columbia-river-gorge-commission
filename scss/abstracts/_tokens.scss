@@ -1,0 +1,111 @@
+// Design Tokens as CSS Custom Properties
+// Migrated from SCSS variables to enable runtime theming
+
+:root {
+    // ============================================
+    // COLORS
+    // ============================================
+
+    // Gray scale
+    --gray-0: #ffffff;
+    --gray-50: #fafafa;
+    --gray-100: #efefef;
+    --gray-200: #dcdcdc;
+    --gray-300: #bdbdbd;
+    --gray-400: #989898;
+    --gray-500: #7c7c7c;
+    --gray-600: #656565;
+    --gray-700: #525252;
+    --gray-800: #464646;
+    --gray-900: #3d3d3d;
+    --gray-950: #292929;
+    --gray-1000: #000000;
+
+    // Green scale (primary brand)
+    --green-50: #f4f5f0;
+    --green-100: #e7e8df;
+    --green-200: #d3d4c2;
+    --green-300: #b6b89e;
+    --green-400: #9a9e7d;
+    --green-500: #7e8260;
+    --green-600: #61664a;
+    --green-700: #565a43;
+    --green-800: #3f4133;
+    --green-900: #37392e;
+    --green-950: #1c1d16;
+
+    // Blue scale (secondary accent)
+    --blue-50: #f4f8fb;
+    --blue-100: #e7f0f7;
+    --blue-200: #cadfed;
+    --blue-300: #9cc4dd;
+    --blue-400: #67a6c9;
+    --blue-500: #438bb4;
+    --blue-600: #326f97;
+    --blue-700: #285676;
+    --blue-800: #264c66;
+    --blue-900: #244156;
+    --blue-950: #182a39;
+
+    // Orange scale (accent/CTA)
+    --orange-50: #fbf8ef;
+    --orange-100: #f7f0e0;
+    --orange-200: #e7d2a0;
+    --orange-300: #dab66f;
+    --orange-400: #d19f4e;
+    --orange-500: #c88338;
+    --orange-600: #b0672f;
+    --orange-700: #934c2a;
+    --orange-800: #783e28;
+    --orange-900: #643423;
+    --orange-950: #381a10;
+
+    // ============================================
+    // SPACING
+    // ============================================
+
+    --spacing-050: 0.125rem;
+    --spacing-100: 0.25rem;
+    --spacing-200: 0.5rem;
+    --spacing-300: 0.75rem;
+    --spacing-400: 1rem;
+    --spacing-500: 1.5rem;
+    --spacing-600: 2rem;
+    --spacing-700: 3rem;
+    --spacing-800: 4rem;
+    --spacing-900: 6rem;
+
+    // ============================================
+    // TYPE SIZES (Fluid - Utopia)
+    // https://utopia.fyi/type/calculator/?c=320,16,1.125,1920,20,1.25,6,4,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12
+    // ============================================
+
+    --type-size-050: clamp(0.5119rem, 0.6469rem + -0.1125vw, 0.6244rem);
+    --type-size-100: clamp(0.64rem, 0.715rem + -0.0625vw, 0.7025rem);
+    --type-size-200: clamp(0.79rem, 0.788rem + 0.01vw, 0.8rem);
+    --type-size-300: clamp(0.8888rem, 0.8665rem + 0.1113vw, 1rem);
+    --type-size-400: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+    --type-size-500: clamp(1.125rem, 1.0375rem + 0.4375vw, 1.5625rem);
+    --type-size-600: clamp(1.2656rem, 1.1281rem + 0.6875vw, 1.9531rem);
+    --type-size-700: clamp(1.4238rem, 1.2203rem + 1.0175vw, 2.4413rem);
+    --type-size-800: clamp(1.6019rem, 1.3119rem + 1.45vw, 3.0519rem);
+    --type-size-900: clamp(1.8019rem, 1.3993rem + 2.0131vw, 3.815rem);
+    --type-size-1000: clamp(2.0275rem, 1.4794rem + 2.7406vw, 4.7681rem);
+
+    // ============================================
+    // BORDER RADIUS
+    // ============================================
+
+    --border-radius-050: 0.125rem;
+    --border-radius-100: 0.25rem;
+    --border-radius-200: 0.5rem;
+
+    // ============================================
+    // FONTS
+    // ============================================
+
+    --font-national-park: "National Park", sans-serif;
+    --font-lexend: "Lexend", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --font-noto-serif: "Noto Serif", serif;
+}

@@ -1,30 +1,30 @@
 @use "../../abstracts" as *;
 
 .application {
-    border: 1px solid $green-200;
-    border-radius: $border-radius-100;
-    background-color: $green-50;
-    font-family: $inter;
+    border: 1px solid var(--green-200);
+    border-radius: var(--border-radius-100);
+    background-color: var(--green-50);
+    font-family: var(--font-inter);
 
     &__header {
-        padding: $spacing-400;
-        color: $green-700;
+        padding: var(--spacing-400);
+        color: var(--green-700);
 
         &-wrapper {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid $green-200;
-            padding-bottom: $spacing-200;
+            border-bottom: 1px solid var(--green-200);
+            padding-bottom: var(--spacing-200);
         }
     }
 
     &__body {
-        padding: $spacing-400;
+        padding: var(--spacing-400);
         padding-top: 0;
-        font-size: $type-size-300;
+        font-size: var(--type-size-300);
         display: grid;
-        gap: $spacing-100;
+        gap: var(--spacing-100);
         align-items: start;
 
         strong {
@@ -33,45 +33,45 @@
     }
 
     &__footer {
-        padding: $spacing-400;
+        padding: var(--spacing-400);
         padding-top: 0;
     }
 
     &__number {
-        font-size: $type-size-400;
+        font-size: var(--type-size-400);
     }
 
     &__status {
-        font-size: $type-size-200;
+        font-size: var(--type-size-200);
         font-weight: 550;
     }
 
     &__decision {
-        background: $green-100;
-        border: 1px solid $green-300;
-        padding: $spacing-300;
-        margin-top: $spacing-300;
-        color: $green-900;
+        background: var(--green-100);
+        border: 1px solid var(--green-300);
+        padding: var(--spacing-300);
+        margin-top: var(--spacing-300);
+        color: var(--green-900);
         display: grid;
-        gap: $spacing-100;
-        font-size: $type-size-300;
+        gap: var(--spacing-100);
+        font-size: var(--type-size-300);
     }
 
     &__files {
-        border-top: 1px solid $green-200;
-        padding-top: $spacing-300;
+        border-top: 1px solid var(--green-200);
+        padding-top: var(--spacing-300);
         display: flex;
         flex-wrap: wrap;
-        gap: $spacing-200 $spacing-600;
+        gap: var(--spacing-200) var(--spacing-600);
     }
 
     &__file {
-        font-size: $type-size-200;
+        font-size: var(--type-size-200);
         font-weight: 550;
-        color: $green-900;
+        color: var(--green-900);
         display: inline-flex;
         align-items: center;
-        gap: $spacing-100;
+        gap: var(--spacing-100);
 
         svg {
             width: 12px;

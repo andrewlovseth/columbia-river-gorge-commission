@@ -2,14 +2,14 @@
 
 .commissioners,
 .staff {
-    padding-top: $spacing-800;
+    padding-top: var(--spacing-800);
 }
 
 .person {
     &__grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
-        gap: $spacing-600;
+        gap: var(--spacing-600);
     }
 
     &__header {
@@ -29,21 +29,21 @@
             height: 100%;
             object-fit: cover;
             aspect-ratio: 1 / 1;
-            border: 1px solid $green-700;
+            border: 1px solid var(--green-700);
         }
     }
 
     &__meta {
-        padding-top: $spacing-300;
+        padding-top: var(--spacing-300);
         text-align: center;
         display: grid;
-        gap: $spacing-200;
+        gap: var(--spacing-200);
     }
 
     &__name {
-        color: $green-700;
+        color: var(--green-700);
         font-weight: 550;
-        font-size: $type-size-400;
+        font-size: var(--type-size-400);
 
         a:hover {
             text-decoration: underline;
@@ -55,19 +55,19 @@
     &__appointment,
     &__term,
     &__title {
-        font-size: $type-size-200;
+        font-size: var(--type-size-200);
         line-height: 1.1;
-        color: $orange-950;
-        font-family: $noto-serif;
+        color: var(--orange-950);
+        font-family: var(--font-noto-serif);
         font-weight: 500;
     }
 
     &__position {
-        font-size: $type-size-200;
+        font-size: var(--type-size-200);
         text-transform: uppercase;
         letter-spacing: 0.05em;
         font-weight: 600;
         margin-bottom: -0.25rem;
-        color: $green-700;
+        color: var(--green-700);
     }
 }

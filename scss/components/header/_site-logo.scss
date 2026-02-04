@@ -7,8 +7,8 @@
         &__link {
             display: block;
             position: absolute;
-            top: $spacing-300;
-            left: $spacing-600;
+            top: var(--spacing-300);
+            left: var(--spacing-600);
             z-index: 2222;
         }
     }

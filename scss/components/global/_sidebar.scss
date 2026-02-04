@@ -6,11 +6,11 @@
     @include mq(desktop-small) {
         position: sticky;
         top: 224px;
-        background: $orange-50;
-        padding: $spacing-500;
-        border: 1px solid $green-500;
+        background: var(--orange-50);
+        padding: var(--spacing-500);
+        border: 1px solid var(--green-500);
         align-self: start;
-        margin-bottom: $spacing-400;
+        margin-bottom: var(--spacing-400);
         display: block;
     }
 
@@ -19,18 +19,18 @@
     }
 
     &__title {
-        font-size: $type-size-400;
+        font-size: var(--type-size-400);
         font-weight: 400;
-        font-family: $lexend;
-        color: $green-700;
-        padding-bottom: $spacing-300;
+        font-family: var(--font-lexend);
+        color: var(--green-700);
+        padding-bottom: var(--spacing-300);
     }
     &__menu {
         padding: 0;
         margin: 0;
         line-height: 1em;
         display: grid;
-        gap: $spacing-300;
+        gap: var(--spacing-300);
     }
 
     &__item {
@@ -39,7 +39,7 @@
     &__link {
         display: block;
         font-size: 1rem;
-        color: $orange-950;
+        color: var(--orange-950);
         font-weight: 550;
 
         &:hover,
@@ -51,19 +51,19 @@
     &__header {
         font-size: 0.675rem;
         text-transform: uppercase;
-        color: rgba($orange-950, 0.5);
+        color: rgba(56, 26, 16, 0.5);
         letter-spacing: 0.05em;
         font-weight: 600;
     }
 
     &__divider {
-        padding: $spacing-200 0;
+        padding: var(--spacing-200) 0;
         &::before {
             content: "";
             display: block;
             width: 100%;
             height: 1px;
-            background: $green-100;
+            background: var(--green-100);
         }
     }
 }

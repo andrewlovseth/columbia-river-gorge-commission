@@ -6,32 +6,32 @@ input,
 select,
 optgroup,
 textarea {
-    font-family: $national-park;
+    font-family: var(--font-national-park);
 }
 
 a {
-    color: $gray-900;
+    color: var(--gray-900);
     text-decoration: none;
 }
 
 ::-moz-selection {
-    background: $blue-500;
+    background: var(--blue-500);
     text-shadow: none;
 }
 
 ::selection {
-    background: $blue-500;
+    background: var(--blue-500);
     color: white;
     text-shadow: none;
 }
 
 .page-title {
-    font-size: $type-size-900;
-    color: $green-700;
+    font-size: var(--type-size-900);
+    color: var(--green-700);
     font-weight: 400;
-    font-family: $lexend;
+    font-family: var(--font-lexend);
 
     &.small {
-        font-size: $type-size-700;
+        font-size: var(--type-size-700);
     }
 }

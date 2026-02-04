@@ -1,17 +1,17 @@
 @use "../../abstracts" as *;
 
 .site-footer {
-    padding: $spacing-600;
-    background: $green-700;
-    color: $orange-50;
+    padding: var(--spacing-600);
+    background: var(--green-700);
+    color: var(--orange-50);
 
     @include mq(desktop-small) {
-        padding: $spacing-800 $spacing-600;
+        padding: var(--spacing-800) var(--spacing-600);
     }
 
     &__wrapper {
         display: grid;
-        gap: $spacing-600;
+        gap: var(--spacing-600);
         max-width: 1200px;
         margin: 0 auto;
 
@@ -34,7 +34,7 @@
         }
 
         a {
-            color: $orange-50;
+            color: var(--orange-50);
 
             &.email,
             &:hover {
@@ -44,9 +44,9 @@
     }
 
     .copyright {
-        border-top: 1px solid rgba($orange-50, 0.5);
-        margin-top: $spacing-600;
-        padding-top: $spacing-300;
+        border-top: 1px solid rgba(251, 248, 239, 0.5);
+        margin-top: var(--spacing-600);
+        padding-top: var(--spacing-300);
         grid-column: 1 / -1;
 
         @include mq(tablet) {
@@ -64,14 +64,14 @@
 
         .links {
             display: flex;
-            gap: $spacing-400;
+            gap: var(--spacing-400);
 
             @include mq(tablet) {
                 justify-content: flex-end;
             }
 
             a {
-                color: $orange-50;
+                color: var(--orange-50);
                 font-size: 0.875rem;
 
                 &:hover {
@@ -85,7 +85,7 @@
 .footer-nav {
     @include mq(tablet-small) {
         columns: 2;
-        column-gap: $spacing-600;
+        column-gap: var(--spacing-600);
     }
 
     @include mq(tablet) {
@@ -94,28 +94,28 @@
     }
 
     &__group {
-        margin-bottom: $spacing-600;
+        margin-bottom: var(--spacing-600);
         break-inside: avoid-column;
     }
     &__header {
         font-size: 0.875rem;
         text-transform: uppercase;
         letter-spacing: 0.05em;
-        color: $orange-50;
+        color: var(--orange-50);
         font-weight: 550;
         display: inline-block;
         border-bottom: 1px solid;
-        margin-bottom: $spacing-200;
+        margin-bottom: var(--spacing-200);
     }
 
     &__list {
         padding: 0;
         display: grid;
-        gap: $spacing-200;
+        gap: var(--spacing-200);
     }
 
     &__link {
-        color: $orange-50;
+        color: var(--orange-50);
         font-size: 0.875rem;
 
         &:hover {

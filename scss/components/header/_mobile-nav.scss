@@ -2,9 +2,9 @@
 
 .site-header__mobile {
     display: grid;
-    gap: $spacing-600;
+    gap: var(--spacing-600);
     grid-template-columns: minmax(14rem, 16rem) 1fr;
-    padding: $spacing-600;
+    padding: var(--spacing-600);
     align-items: center;
     position: relative;
     z-index: 1000;
@@ -28,8 +28,8 @@
     width: 75%;
     z-index: 8888;
     overflow-y: scroll;
-    background-color: $green-800;
-    border-right: 1px solid $green-300;
+    background-color: var(--green-800);
+    border-right: 1px solid var(--green-300);
     box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
     transform: translateX(-100%);
     transition: all 0.3s ease-in-out;
@@ -45,47 +45,47 @@
 }
 
 .mobile-nav {
-    padding: $spacing-600;
+    padding: var(--spacing-600);
     &__group {
-        margin-bottom: $spacing-600;
+        margin-bottom: var(--spacing-600);
     }
     &__header {
         font-size: 0.875rem;
         text-transform: uppercase;
         letter-spacing: 0.05em;
-        color: $orange-50;
+        color: var(--orange-50);
         font-weight: 550;
         display: inline-block;
         border-bottom: 1px solid;
-        margin-bottom: $spacing-200;
+        margin-bottom: var(--spacing-200);
     }
 
     &__list {
         padding: 0;
         display: grid;
-        gap: $spacing-200;
+        gap: var(--spacing-200);
     }
 
     .search {
         .mobile-nav__link {
             display: flex;
             align-items: center;
-            gap: $spacing-200;
+            gap: var(--spacing-200);
 
 
             svg {
                 display: block;
                 width: 12px;
                 height: 12px;
-                fill: $gray-0;
+                fill: var(--gray-0);
             }
         }
     }
-    
+
     .translate {
         a.glink span {
             font-size: 0.875rem !important;
-            color: $orange-50;
+            color: var(--orange-50);
         }
 
         a.glink.gt-current-lang {
@@ -95,7 +95,7 @@
     }
 
     &__link {
-        color: $orange-50;
+        color: var(--orange-50);
         font-size: 0.875rem;
 
         &:hover {
@@ -105,9 +105,9 @@
 }
 
 .site-nav__mobile {
-    padding: $spacing-600;
+    padding: var(--spacing-600);
     display: grid;
-    gap: $spacing-600;
+    gap: var(--spacing-600);
     align-self: start;
 
     &-item {
@@ -118,13 +118,13 @@
 
     &-link {
         display: block;
-        color: $gray-0;
+        color: var(--gray-0);
         text-transform: uppercase;
-        font-size: $type-size-100;
+        font-size: var(--type-size-100);
         transition: all 150ms ease;
 
         &:hover {
-            color: $gray-0;
+            color: var(--gray-0);
         }
     }
 }
@@ -150,9 +150,9 @@
 .hamburger {
     display: grid;
     justify-content: end;
-    padding: $spacing-400 $spacing-600;
-    background: $orange-50;
-    border-bottom: 1px solid $green-500;
+    padding: var(--spacing-400) var(--spacing-600);
+    background: var(--orange-50);
+    border-bottom: 1px solid var(--green-500);
 
     @include mq(tablet) {
         display: flex;
@@ -179,10 +179,10 @@
     &__patty {
         width: 2rem;
         height: 2px;
-        background: $green-700;
+        background: var(--green-700);
         transition: all 0.2s;
         position: relative;
-        border-radius: $spacing-050;
+        border-radius: var(--spacing-050);
 
         &:after,
         &:before {
@@ -190,11 +190,11 @@
             display: block;
             width: 2rem;
             height: 2px;
-            background: $green-700;
+            background: var(--green-700);
             position: absolute;
             z-index: 1;
             transition: all 0.2s;
-            border-radius: $spacing-050;
+            border-radius: var(--spacing-050);
         }
 
         &:before {

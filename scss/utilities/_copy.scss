@@ -1,12 +1,12 @@
 @use "../abstracts" as *;
 
 .copy-1 {
-    font-size: $type-size-500;
+    font-size: var(--type-size-500);
     line-height: 1.5;
 }
 
 .copy-2 {
-    font-size: $type-size-400;
+    font-size: var(--type-size-400);
     line-height: 1.5;
 }
 
@@ -18,7 +18,7 @@
 .copy {
     a {
         text-decoration: underline;
-        color: $green-700;
+        color: var(--green-700);
     }
 
     h1,
@@ -35,32 +35,32 @@
     }
 
     h1 {
-        font-size: $type-size-700;
+        font-size: var(--type-size-700);
     }
 
     h2 {
-        font-size: $type-size-600;
+        font-size: var(--type-size-600);
     }
 
     h3 {
-        font-size: $type-size-500;
+        font-size: var(--type-size-500);
     }
 
     h4 {
-        font-size: $type-size-400;
+        font-size: var(--type-size-400);
     }
 
     h5 {
-        font-size: $type-size-300;
+        font-size: var(--type-size-300);
     }
 
     h6 {
-        font-size: $type-size-200;
+        font-size: var(--type-size-200);
     }
 
     .wp-block-quote {
-        border-left: 4px solid $green-700;
-        padding-left: $spacing-400;
+        border-left: 4px solid var(--green-700);
+        padding-left: var(--spacing-400);
 
         & * {
             font-size: 0.875em;
@@ -68,9 +68,9 @@
     }
 
     .wp-element-caption {
-        font-size: $type-size-300;
+        font-size: var(--type-size-300);
         font-style: italic;
-        color: $gray-700;
+        color: var(--gray-700);
         margin-top: 4px;
         text-align: right;
     }
@@ -82,6 +82,6 @@
     }
 
     img {
-        border: 1px solid $gray-200;
+        border: 1px solid var(--gray-200);
     }
 }

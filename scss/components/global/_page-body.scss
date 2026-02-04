@@ -1,5 +1,5 @@
 @use "../../abstracts" as *;
 .default-content {
-    font-family: $inter;
+    font-family: var(--font-inter);
     --flow-spacer: 1.5rem;
 }

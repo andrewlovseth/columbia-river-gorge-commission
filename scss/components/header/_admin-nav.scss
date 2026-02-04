@@ -1,14 +1,14 @@
 @use "../../abstracts" as *;
 
 .admin-nav {
-    background: $green-700;
-    padding: 0 $spacing-600;
-    border-bottom: 1px solid $orange-100;
+    background: var(--green-700);
+    padding: 0 var(--spacing-600);
+    border-bottom: 1px solid var(--orange-100);
 
     &__list {
         justify-content: flex-end;
         align-items: center;
-        gap: $spacing-600;
+        gap: var(--spacing-600);
         padding: 0;
         margin: 0;
         left: unset;
@@ -16,16 +16,16 @@
         display: flex;
 
         @include mq(desktop-small) {
-            gap: $spacing-700;
+            gap: var(--spacing-700);
         }
 
         &-item {
             & > a {
                 display: flex;
                 align-items: center;
-                padding: $spacing-300 0;
+                padding: var(--spacing-300) 0;
                 gap: 6px;
-                color: $orange-50;
+                color: var(--orange-50);
                 font-size: 0.75rem;
                 font-weight: 500;
 

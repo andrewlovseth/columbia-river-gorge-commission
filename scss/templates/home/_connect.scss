@@ -1,11 +1,11 @@
 @use "../../abstracts" as *;
 
 .connect {
-    padding-bottom: $spacing-600;
+    padding-bottom: var(--spacing-600);
 
     &__wrapper {
         display: grid;
-        gap: $spacing-400;
+        gap: var(--spacing-400);
         grid-template-areas:
             "news"
             "meetings"
@@ -20,11 +20,11 @@
     }
 
     &__title {
-        margin-bottom: $spacing-400;
+        margin-bottom: var(--spacing-400);
         font-weight: 400;
-        font-size: $type-size-500;
-        border-bottom: 2px solid $orange-950;
-        padding-bottom: $spacing-200;
+        font-size: var(--type-size-500);
+        border-bottom: 2px solid var(--orange-950);
+        padding-bottom: var(--spacing-200);
 
         &.no-underline {
             border-bottom: none;
@@ -34,17 +34,17 @@
         &.has-icon {
             display: flex;
             align-items: center;
-            gap: $spacing-200;
+            gap: var(--spacing-200);
         }
     }
 
     &__group {
-        background-color: $orange-50;
-        border: 1px solid $orange-200;
-        padding: $spacing-600;
+        background-color: var(--orange-50);
+        border: 1px solid var(--orange-200);
+        padding: var(--spacing-600);
         display: grid;
         grid-template-rows: auto 1fr auto;
-        gap: $spacing-400;
+        gap: var(--spacing-400);
     }
 
     &__news {
@@ -52,46 +52,46 @@
 
         &-posts {
             display: grid;
-            gap: $spacing-400;
+            gap: var(--spacing-400);
             align-content: start;
 
             & > *:not(:last-child) {
-                border-bottom: 1px solid $gray-100;
-                padding-bottom: $spacing-400;
+                border-bottom: 1px solid var(--gray-100);
+                padding-bottom: var(--spacing-400);
             }
         }
 
         &-link {
             display: grid;
             grid-template-columns: 6.5rem minmax(0, 1fr);
-            gap: $spacing-200;
+            gap: var(--spacing-200);
         }
 
         &-date {
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            gap: $spacing-100;
+            gap: var(--spacing-100);
             text-transform: uppercase;
-            font-size: $type-size-200;
+            font-size: var(--type-size-200);
             font-weight: 600;
             letter-spacing: 0.05em;
         }
 
         .new {
             display: inline-block;
-            font-size: $type-size-100;
+            font-size: var(--type-size-100);
             text-transform: uppercase;
             letter-spacing: 0.1em;
-            color: $gray-1000;
+            color: var(--gray-1000);
             padding: 0.125rem 0.375rem;
             font-weight: 600;
             background-color: #f0c41d;
-            border-radius: $border-radius-100;
+            border-radius: var(--border-radius-100);
         }
 
         &-title {
-            font-size: $type-size-300;
+            font-size: var(--type-size-300);
             font-weight: 500;
             text-decoration: underline;
             line-height: 1.25em;
@@ -103,54 +103,54 @@
 
         &-posts {
             display: grid;
-            gap: $spacing-600;
+            gap: var(--spacing-600);
             align-content: start;
 
             & > *:not(:last-child) {
-                border-bottom: 1px solid $gray-100;
-                padding-bottom: $spacing-600;
+                border-bottom: 1px solid var(--gray-100);
+                padding-bottom: var(--spacing-600);
             }
         }
 
         &-post {
             display: grid;
             grid-template-columns: 3rem minmax(0, 1fr);
-            gap: $spacing-400;
+            gap: var(--spacing-400);
             align-items: start;
         }
 
         &-date {
-            border: 1px solid $orange-950;
+            border: 1px solid var(--orange-950);
         }
 
         &-month {
-            font-size: $type-size-200;
+            font-size: var(--type-size-200);
             font-weight: 600;
             letter-spacing: 0.05em;
             background: #b02f2f;
-            color: $gray-0;
+            color: var(--gray-0);
             text-align: center;
             font-weight: 400;
             text-transform: uppercase;
             letter-spacing: 0.1em;
             font-size: 0.6125rem;
-            padding: $spacing-050;
+            padding: var(--spacing-050);
         }
 
         &-day {
-            font-size: $type-size-500;
+            font-size: var(--type-size-500);
             font-weight: 400;
             letter-spacing: 0.05em;
-            background: $gray-0;
+            background: var(--gray-0);
             display: grid;
             place-content: center;
-            padding: $spacing-200 $spacing-100;
+            padding: var(--spacing-200) var(--spacing-100);
             line-height: 1em;
         }
 
         &-title {
-            padding-top: $spacing-100;
-            font-size: $type-size-300;
+            padding-top: var(--spacing-100);
+            font-size: var(--type-size-300);
             font-weight: 550;
         }
 
@@ -161,26 +161,26 @@
         }
 
         &-time {
-            font-size: $type-size-200;
+            font-size: var(--type-size-200);
             font-weight: 500;
-            color: $green-700;
-            padding-top: $spacing-100;
+            color: var(--green-700);
+            padding-top: var(--spacing-100);
         }
         &-agenda {
-            padding-top: $spacing-100;
+            padding-top: var(--spacing-100);
             &-file {
-                font-size: $type-size-200;
+                font-size: var(--type-size-200);
                 font-weight: 550;
-                color: $green-900;
+                color: var(--green-900);
                 display: inline-flex;
                 align-items: center;
-                gap: $spacing-200;
+                gap: var(--spacing-200);
 
                 svg {
                     width: 12px;
 
                     path {
-                        fill: $green-700;
+                        fill: var(--green-700);
                     }
                 }
 
@@ -191,8 +191,8 @@
         }
 
         .no-agenda {
-            font-size: $type-size-200;
-            color: $gray-500;
+            font-size: var(--type-size-200);
+            color: var(--gray-500);
             font-style: italic;
         }
     }
@@ -203,46 +203,46 @@
         &-form {
             width: 100%;
             display: grid;
-            gap: $spacing-200;
+            gap: var(--spacing-200);
             grid-template-columns: 1fr auto;
         }
 
         &-email {
-            border: 1px solid $orange-200;
-            padding: $spacing-300;
+            border: 1px solid var(--orange-200);
+            padding: var(--spacing-300);
         }
 
         &-submit {
-            border: 1px solid $orange-700;
-            background-color: $orange-500;
-            color: $gray-0;
-            padding: 0 $spacing-400;
+            border: 1px solid var(--orange-700);
+            background-color: var(--orange-500);
+            color: var(--gray-0);
+            padding: 0 var(--spacing-400);
             transition: all 150ms ease-in-out;
 
             &:hover {
-                background-color: $orange-700;
+                background-color: var(--orange-700);
                 cursor: pointer;
             }
         }
     }
 
     &__footer {
-        border-top: 1px solid $gray-400;
-        padding-top: $spacing-300;
-        margin-top: $spacing-400;
+        border-top: 1px solid var(--gray-400);
+        padding-top: var(--spacing-300);
+        margin-top: var(--spacing-400);
         display: flex;
         align-items: center;
         flex-wrap: wrap;
-        gap: $spacing-400;
+        gap: var(--spacing-400);
 
         a {
             text-decoration: underline;
-            font-size: $type-size-300;
+            font-size: var(--type-size-300);
 
             &.has-icon {
                 display: flex;
                 align-items: center;
-                gap: $spacing-200;
+                gap: var(--spacing-200);
             }
         }
     }

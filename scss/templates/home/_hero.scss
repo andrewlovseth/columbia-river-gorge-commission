@@ -47,7 +47,7 @@
                     background: rgba(black, 0.5);
                     position: absolute;
                     inset: 0;
-                    border-radius: $spacing-050;
+                    border-radius: var(--spacing-050);
                     border: 1px solid transparent;
                     transition: background 0.3s ease, border-color 0.3s ease; // Added transition for smoother effect
                 }
@@ -56,12 +56,12 @@
             &-active {
                 .swiper-pagination-thumb__wrapper::after {
                     background: unset;
-                    border-color: $gray-0;
+                    border-color: var(--gray-0);
                 }
             }
 
             img {
-                border-radius: $spacing-050;
+                border-radius: var(--spacing-050);
             }
         }
     }
@@ -69,7 +69,7 @@
 
 .hero {
     &-swiper {
-        padding: 0 0 $spacing-800 0;
+        padding: 0 0 var(--spacing-800) 0;
     }
 
     &__image {
@@ -96,17 +96,17 @@
         }
 
         &-wrapper {
-            background: $orange-50;
-            border: 1px solid $orange-500;
-            padding: $spacing-400 $spacing-600;
+            background: var(--orange-50);
+            border: 1px solid var(--orange-500);
+            padding: var(--spacing-400) var(--spacing-600);
             text-align: center;
-            width: calc(100% - $spacing-600);
+            width: calc(100% - var(--spacing-600));
             max-width: 64rem;
             margin: 0 auto;
-            box-shadow: 0 4px 6px rgba($gray-1000, 0.1);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 
             @include mq(tablet) {
-                padding: $spacing-600;
+                padding: var(--spacing-600);
             }
         }
 

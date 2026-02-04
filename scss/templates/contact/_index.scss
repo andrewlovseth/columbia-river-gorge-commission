@@ -2,7 +2,7 @@
 
 .contact {
     display: grid;
-    gap: $spacing-600;
+    gap: var(--spacing-600);
 
     @include mq(tablet) {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -20,18 +20,18 @@
 
     .copy .contact__header {
         margin-top: 0;
-        padding-bottom: $spacing-100;
-        color: $green-700;
+        padding-bottom: var(--spacing-100);
+        color: var(--green-700);
     }
 
     &__item {
         & + .contact__item {
-            margin-top: $spacing-600;
+            margin-top: var(--spacing-600);
         }
     }
 
     .copy .contact__link {
-        color: $orange-500;
+        color: var(--orange-500);
     }
 }
 

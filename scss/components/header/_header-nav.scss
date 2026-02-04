@@ -19,15 +19,15 @@
         z-index: 4444;
 
         width: 17.5rem;
-        padding: $spacing-500;
-        background: $orange-50;
-        border: 1px solid $green-300;
-        border-radius: $spacing-100;
+        padding: var(--spacing-500);
+        background: var(--orange-50);
+        border: 1px solid var(--green-300);
+        border-radius: var(--spacing-100);
         box-shadow: -17px 221px 62px 0px rgba(0, 0, 0, 0), -11px 141px 57px 0px rgba(0, 0, 0, 0.01),
             -6px 80px 48px 0px rgba(0, 0, 0, 0.05), -3px 35px 35px 0px rgba(0, 0, 0, 0.09),
             -1px 9px 19px 0px rgba(0, 0, 0, 0.1);
 
-        gap: $spacing-300;
+        gap: var(--spacing-300);
     }
 
     &__menu-item {
@@ -39,19 +39,19 @@
     &__menu-header {
         font-size: 0.675rem;
         text-transform: uppercase;
-        color: rgba($orange-950, 0.5);
+        color: rgba(56, 26, 16, 0.5);
         letter-spacing: 0.05em;
         font-weight: 600;
     }
 
     &__menu-divider {
-        padding: $spacing-200 0;
+        padding: var(--spacing-200) 0;
         &::before {
             content: "";
             display: block;
             width: 100%;
             height: 1px;
-            background: $green-100;
+            background: var(--green-100);
         }
     }
 
@@ -59,7 +59,7 @@
         a {
             display: block;
             font-size: 1rem;
-            color: $orange-950;
+            color: var(--orange-950);
             font-weight: 550;
 
             &:hover {
