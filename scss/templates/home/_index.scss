@@ -6,7 +6,7 @@
 
 @forward "connect";
 
-@use "./abstracts" as *;
+@use "../../abstracts" as *;
 body.home {
     .site-content {
         padding: 0;

@@ -10,7 +10,7 @@
 
 @forward "search";
 
-@use "./abstracts" as *;
+@use "../../abstracts" as *;
 
 .site-header {
     @include mq(desktop-small) {
